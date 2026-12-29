@@ -36,7 +36,8 @@
       102087579,
       1159157271,
       1159157333,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -55,13 +56,14 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1159157629,
         "wing_id": 1159157333
       }
     ],
     "wof:id": 1159157629,
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566243,
     "wof:name": "A11A",
     "wof:parent_id": 1159157339,
     "wof:placetype": "venue",
@@ -79,5 +81,5 @@
     -122.38967065593461,
     37.61125955230164
   ],
-  "geometry": {"coordinates":[-122.38967065593461,37.61125955230164],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389671,37.61126]}
 }

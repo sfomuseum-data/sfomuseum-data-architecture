@@ -48,7 +48,8 @@
       102087579,
       1159554803,
       1159554829,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -69,13 +70,14 @@
         "enclosure_id": 1159157893,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554829
       }
     ],
     "wof:id": 1159157893,
     "wof:label": "D-06 Kids’ Spot (1997-08-01 - 2000~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "D-06 Kids’ Spot",
     "wof:parent_id": 1159554829,
     "wof:placetype": "enclosure",
@@ -95,5 +97,5 @@
     -122.38274,
     37.617227
   ],
-  "geometry": {"coordinates":[-122.38274,37.617227],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.38274,37.617227]}
 }

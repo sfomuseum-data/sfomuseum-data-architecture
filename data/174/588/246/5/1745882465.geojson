@@ -74,7 +74,7 @@
     ],
     "wof:id": 1745882465,
     "wof:label": "B-15 Harvey Milk Temporary Wall Gallery (2021-05-25)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "HM02 Harvey Milk Temporary Wall Gallery",
     "wof:parent_id": 1745882139,
     "wof:placetype": "enclosure",
@@ -83,7 +83,8 @@
     ],
     "wof:repo": "sfomuseum-data-architecture",
     "wof:superseded_by": [
-      1745887101
+      1745887101,
+      1763588497
     ],
     "wof:supersedes": []
   },
@@ -93,5 +94,5 @@
     -122.38493393766383,
     37.61356445503508
   ],
-  "geometry": {"coordinates":[[[-122.38510799851854,37.61356090277274],[-122.3849481467132,37.613127526767144],[-122.38493393766383,37.61313285516066],[-122.38509378946917,37.61356445503508],[-122.38510799851854,37.61356090277274]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.385108,37.613561],[-122.384948,37.613128],[-122.384934,37.613133],[-122.385094,37.613564],[-122.385108,37.613561]]]}
 }

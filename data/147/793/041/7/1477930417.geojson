@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930417,
     "wof:label": "F5 (2019-10)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "F5",
     "wof:parent_id": 1477855703,
     "wof:placetype": "venue",
@@ -93,7 +93,10 @@
     ],
     "wof:supersedes": [
       1477921771,
-      1477930421
+      1477921773,
+      1477930421,
+      1729792491,
+      1745882239
     ],
     "wof:tags": []
   },
@@ -103,5 +106,5 @@
     -122.38719426999995,
     37.62016391000003
   ],
-  "geometry": {"coordinates":[-122.38719426999995,37.62016391000003],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387194,37.620164]}
 }

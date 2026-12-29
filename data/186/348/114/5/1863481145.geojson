@@ -1,5 +1,5 @@
 {
-  "id": 1360516173,
+  "id": 1863481145,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2019-07-23",
@@ -47,7 +47,8 @@
       102087579,
       85688637,
       1159157271,
-      1159157307
+      1159157307,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "enclosure_id": 1863481145,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157307
       }
     ],
     "wof:id": 1863481145,
     "wof:label": "F-09 Terminal 3 Connector Arrival Level (2017~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "F-09 Terminal 3 Connector Arrival Level",
     "wof:parent_id": 1159157307,
     "wof:placetype": "enclosure",
@@ -91,5 +93,5 @@
     -122.38817590282852,
     37.61704617991742
   ],
-  "geometry": {"coordinates":[[[-122.3888884122538,37.61686391006444],[-122.3882173277951,37.61704617991742],[-122.38817590282852,37.6169384750043],[-122.38884698728722,37.61675620515132],[-122.3888884122538,37.61686391006444]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.388888,37.616864],[-122.388217,37.617046],[-122.388176,37.616938],[-122.388847,37.616756],[-122.388888,37.616864]]]}
 }

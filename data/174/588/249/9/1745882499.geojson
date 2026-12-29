@@ -87,7 +87,7 @@
     ],
     "wof:id": 1745882499,
     "wof:label": "A-07 International Central Case (2021-05-25)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A-07 International Central Case",
     "wof:parent_id": 1745882437,
     "wof:placetype": "enclosure",
@@ -95,7 +95,9 @@
       "gallery"
     ],
     "wof:repo": "sfomuseum-data-architecture",
-    "wof:superseded_by": [],
+    "wof:superseded_by": [
+      1763588541
+    ],
     "wof:supersedes": [
       1729792789
     ],
@@ -107,5 +109,5 @@
     -122.38906331300001,
     37.615653619
   ],
-  "geometry": {"coordinates":[[[-122.38911454599997,37.615644997000004],[-122.389101165,37.61561189499997],[-122.38906331300001,37.615621471],[-122.38907823099998,37.615653619],[-122.38911454599997,37.615644997000004]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.389115,37.615645],[-122.389101,37.615612],[-122.389063,37.615621],[-122.389078,37.615654],[-122.389115,37.615645]]]}
 }

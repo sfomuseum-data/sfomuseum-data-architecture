@@ -1,5 +1,5 @@
 {
-  "id": 1360541701,
+  "id": 1763601213,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2020-05-01",
@@ -76,7 +76,7 @@
     ],
     "wof:id": 1763601213,
     "wof:label": "AML Aviation Museum Gallery 04b Special Collections Room (2017~ - 2017-06-23)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "AML Aviation Museum Gallery 04b Special Collections Room",
     "wof:parent_id": 1477855833,
     "wof:placetype": "enclosure",
@@ -85,6 +85,7 @@
     ],
     "wof:repo": "sfomuseum-data-architecture",
     "wof:superseded_by": [
+      1729813685,
       1914589553
     ],
     "wof:supersedes": [
@@ -98,5 +99,5 @@
     -122.387939,
     37.614512
   ],
-  "geometry": {"coordinates":[-122.387939,37.614512],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387939,37.614512]}
 }

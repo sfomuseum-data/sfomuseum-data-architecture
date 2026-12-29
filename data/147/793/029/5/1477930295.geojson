@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930295,
     "wof:label": "A6 (2019-10)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A6",
     "wof:parent_id": 1477855835,
     "wof:placetype": "venue",
@@ -92,7 +92,9 @@
       1729792621
     ],
     "wof:supersedes": [
-      1477855857
+      1477855857,
+      1729792587,
+      1745882345
     ],
     "wof:tags": []
   },
@@ -102,5 +104,5 @@
     -122.38917442599995,
     37.61267443400004
   ],
-  "geometry": {"coordinates":[-122.38917442599995,37.61267443400004],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389174,37.612674]}
 }

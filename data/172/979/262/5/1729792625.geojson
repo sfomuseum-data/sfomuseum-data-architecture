@@ -73,7 +73,7 @@
     ],
     "wof:id": 1729792625,
     "wof:label": "A7 (2020-~05)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A7",
     "wof:parent_id": 1729792581,
     "wof:placetype": "venue",
@@ -85,7 +85,8 @@
       1745882383
     ],
     "wof:supersedes": [
-      1477930297
+      1477930297,
+      1729792589
     ],
     "wof:tags": []
   },
@@ -95,5 +96,5 @@
     -122.38919252541936,
     37.612626857516474
   ],
-  "geometry": {"coordinates":[-122.38919252541936,37.612626857516474],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389193,37.612627]}
 }

@@ -83,7 +83,7 @@
     ],
     "wof:id": 1745882389,
     "wof:label": "A12 (2021-05-25)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A12",
     "wof:parent_id": 1745882337,
     "wof:placetype": "venue",
@@ -95,7 +95,8 @@
       1763588419
     ],
     "wof:supersedes": [
-      1729792635
+      1729792635,
+      1745882357
     ],
     "wof:tags": []
   },
@@ -105,5 +106,5 @@
     -122.39041000317103,
     37.61179813892854
   ],
-  "geometry": {"coordinates":[-122.39041000317103,37.61179813892854],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.39041,37.611798]}
 }

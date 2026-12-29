@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930287,
     "wof:label": "A3 (2019-10)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A3",
     "wof:parent_id": 1477855835,
     "wof:placetype": "venue",
@@ -92,7 +92,9 @@
       1729792605
     ],
     "wof:supersedes": [
-      1477855849
+      1477855849,
+      1729792583,
+      1745882339
     ],
     "wof:tags": []
   },
@@ -102,5 +104,5 @@
     -122.38900381499997,
     37.61387117600003
   ],
-  "geometry": {"coordinates":[-122.38900381499997,37.61387117600003],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389004,37.613871]}
 }

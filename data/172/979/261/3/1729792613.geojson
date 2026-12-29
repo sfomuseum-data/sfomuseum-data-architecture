@@ -78,7 +78,7 @@
     ],
     "wof:id": 1729792613,
     "wof:label": "A2 (2020-~05)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A2",
     "wof:parent_id": 1729792581,
     "wof:placetype": "venue",
@@ -90,7 +90,8 @@
       1745882369
     ],
     "wof:supersedes": [
-      1477930283
+      1477930283,
+      1729792583
     ],
     "wof:tags": []
   },
@@ -100,5 +101,5 @@
     -122.38871303086246,
     37.613354202657824
   ],
-  "geometry": {"coordinates":[-122.38871303086246,37.613354202657824],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.388713,37.613354]}
 }

@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930303,
     "wof:label": "A10 (2019-10)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A10",
     "wof:parent_id": 1477855835,
     "wof:placetype": "venue",
@@ -92,7 +92,9 @@
       1729792631
     ],
     "wof:supersedes": [
-      1477855883
+      1477855883,
+      1729792599,
+      1745882355
     ],
     "wof:tags": []
   },
@@ -102,5 +104,5 @@
     -122.39007898099999,
     37.61227001700007
   ],
-  "geometry": {"coordinates":[-122.39007898099999,37.61227001700007],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.390079,37.61227]}
 }

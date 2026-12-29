@@ -36,7 +36,8 @@
       102085387,
       1745882083,
       1745882195,
-      1745882137
+      1745882137,
+      1745882085
     ],
     "wof:concordances": {
       "flysfo:uuid": "2c252d86-7a42-11e7-bb31-be2e44b06b34"
@@ -56,7 +57,7 @@
         "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1745882221,
-        "wing_id": 1745882137
+        "wing_id": 1745882085
       },
       {
         "building_id": 1745882083,
@@ -72,7 +73,7 @@
     ],
     "wof:id": 1745882221,
     "wof:label": "Security Checkpoint C (2021-05-25)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "Security Checkpoint C",
     "wof:parent_id": 1745882195,
     "wof:placetype": "venue",
@@ -93,5 +94,5 @@
     -122.38382498176018,
     37.615283728182355
   ],
-  "geometry": {"coordinates":[-122.38382498176018,37.615283728182355],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383825,37.615284]}
 }

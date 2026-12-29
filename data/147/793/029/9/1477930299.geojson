@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930299,
     "wof:label": "A8 (2019-10)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A8",
     "wof:parent_id": 1477855835,
     "wof:placetype": "venue",
@@ -92,7 +92,9 @@
       1729792623
     ],
     "wof:supersedes": [
-      1477855877
+      1477855877,
+      1729792589,
+      1745882347
     ],
     "wof:tags": []
   },
@@ -102,5 +104,5 @@
     -122.389572827,
     37.61204798300002
   ],
-  "geometry": {"coordinates":[-122.389572827,37.61204798300002],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389573,37.612048]}
 }

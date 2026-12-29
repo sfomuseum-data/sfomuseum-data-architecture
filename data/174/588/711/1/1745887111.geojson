@@ -1,5 +1,5 @@
 {
-  "id": 1477855941,
+  "id": 1745887111,
   "type": "Feature",
   "properties": {
     "date:inception_lower": "2021-05-25",
@@ -51,6 +51,7 @@
     "wof:geomhash": "65086687fb1ec7c8a8ccb2189c4d6c38",
     "wof:hierarchy": [
       {
+        "arcade_id": 1745885811,
         "building_id": 1745882083,
         "campus_id": 102527513,
         "concourse_id": 1745882437,
@@ -79,7 +80,7 @@
     ],
     "wof:id": 1745887111,
     "wof:label": "AML Aviation Museum Perimeter 08 (2021-05-25)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "AML 08 Aviation Museum Perimeter 08",
     "wof:parent_id": 1745885811,
     "wof:placetype": "enclosure",
@@ -99,5 +100,5 @@
     -122.38788574934006,
     37.61451718431719
   ],
-  "geometry": {"coordinates":[[[-122.38792598247528,37.614487438907396],[-122.38788574934006,37.61449699993328],[-122.3878951370716,37.61451718431719],[-122.38793805241586,37.614507623293896],[-122.38792598247528,37.614487438907396]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387926,37.614487],[-122.387886,37.614497],[-122.387895,37.614517],[-122.387938,37.614508],[-122.387926,37.614487]]]}
 }

@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930315,
     "wof:label": "A15 (2019-10)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A15",
     "wof:parent_id": 1477855835,
     "wof:placetype": "venue",
@@ -92,7 +92,9 @@
       1729792641
     ],
     "wof:supersedes": [
-      1477855869
+      1477855869,
+      1729792601,
+      1745882357
     ],
     "wof:tags": []
   },
@@ -102,5 +104,5 @@
     -122.39049519999998,
     37.61166393100007
   ],
-  "geometry": {"coordinates":[-122.39049519999998,37.61166393100007],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.390495,37.611664]}
 }

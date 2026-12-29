@@ -1,5 +1,5 @@
 {
-  "id": 1477855941,
+  "id": 1729813733,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -53,6 +53,7 @@
     "wof:geomhash": "65086687fb1ec7c8a8ccb2189c4d6c38",
     "wof:hierarchy": [
       {
+        "arcade_id": 1729813675,
         "building_id": 1729792387,
         "campus_id": 102527513,
         "concourse_id": 1729792679,
@@ -81,7 +82,7 @@
     ],
     "wof:id": 1729813733,
     "wof:label": "AML Aviation Museum Perimeter 08 (2020-~05)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "AML 08 AML Perimeter",
     "wof:parent_id": 1729813675,
     "wof:placetype": "enclosure",
@@ -90,6 +91,7 @@
     ],
     "wof:repo": "sfomuseum-data-architecture",
     "wof:superseded_by": [
+      1745887111,
       1914589543
     ],
     "wof:supersedes": [
@@ -103,5 +105,5 @@
     -122.38788574934006,
     37.61451718431719
   ],
-  "geometry": {"coordinates":[[[-122.38792598247528,37.614487438907396],[-122.38788574934006,37.61449699993328],[-122.3878951370716,37.61451718431719],[-122.38793805241586,37.614507623293896],[-122.38792598247528,37.614487438907396]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387926,37.614487],[-122.387886,37.614497],[-122.387895,37.614517],[-122.387938,37.614508],[-122.387926,37.614487]]]}
 }

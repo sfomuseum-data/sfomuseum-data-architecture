@@ -83,7 +83,7 @@
     ],
     "wof:id": 1745882375,
     "wof:label": "A5 (2021-05-25)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A5",
     "wof:parent_id": 1745882337,
     "wof:placetype": "venue",
@@ -95,7 +95,8 @@
       1763588409
     ],
     "wof:supersedes": [
-      1729792619
+      1729792619,
+      1745882345
     ],
     "wof:tags": []
   },
@@ -105,5 +106,5 @@
     -122.38939166546743,
     37.61331510469007
   ],
-  "geometry": {"coordinates":[-122.38939166546743,37.61331510469007],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389392,37.613315]}
 }

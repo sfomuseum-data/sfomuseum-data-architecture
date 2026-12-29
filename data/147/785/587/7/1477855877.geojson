@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477855877,
     "wof:label": "A7 (2019)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A7",
     "wof:parent_id": 1477855835,
     "wof:placetype": "venue",
@@ -89,10 +89,12 @@
     ],
     "wof:repo": "sfomuseum-data-architecture",
     "wof:superseded_by": [
+      1477930299,
       1729792589
     ],
     "wof:supersedes": [
-      1159157639
+      1159157639,
+      1477855883
     ],
     "wof:tags": []
   },
@@ -102,5 +104,5 @@
     -122.389572827,
     37.61204798300002
   ],
-  "geometry": {"coordinates":[-122.389572827,37.61204798300002],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389573,37.612048]}
 }

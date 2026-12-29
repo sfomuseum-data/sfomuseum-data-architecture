@@ -53,6 +53,7 @@
     "wof:geomhash": "57ed5d941a804200a382391c934bdbdb",
     "wof:hierarchy": [
       {
+        "arcade_id": 1477855937,
         "building_id": 1477855605,
         "campus_id": 102527513,
         "concourse_id": 1477855927,
@@ -81,7 +82,7 @@
     ],
     "wof:id": 1477855945,
     "wof:label": "AML Aviation Museum Gallery 04 (2019)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "AML Aviation Museum Gallery 04",
     "wof:parent_id": 1477855937,
     "wof:placetype": "enclosure",
@@ -90,6 +91,7 @@
     ],
     "wof:repo": "sfomuseum-data-architecture",
     "wof:superseded_by": [
+      1729813737,
       1914589547
     ],
     "wof:supersedes": [
@@ -103,5 +105,5 @@
     -122.38792472300003,
     37.61430309000002
   ],
-  "geometry": {"coordinates":[[[-122.38798823000002,37.61428897799999],[-122.38797235300001,37.61426780900001],[-122.38792472300003,37.614280156999996],[-122.38793883599999,37.61430309000002],[-122.38798823000002,37.61428897799999]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387988,37.614289],[-122.387972,37.614268],[-122.387925,37.61428],[-122.387939,37.614303],[-122.387988,37.614289]]]}
 }
