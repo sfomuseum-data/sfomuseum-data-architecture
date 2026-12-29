@@ -8,11 +8,11 @@
     "date:inception_upper": "1974-12-31",
     "edtf:cessation": "1979~",
     "edtf:inception": "1974~",
-    "geom:area": 9.01080008086365e-7,
+    "geom:area": 9.01391999998283e-7,
     "geom:area_square_m": 8826.119417,
     "geom:bbox": "-122.387800,37.612584,-122.386392,37.614364",
-    "geom:latitude": 37.61346621392802,
-    "geom:longitude": -122.38709411472573,
+    "geom:latitude": 37.61346594734071,
+    "geom:longitude": -122.38709444907136,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_approximate": 1,
@@ -40,7 +40,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1530907265,
-    "wof:geomhash": "4d8be523f7a3ae48559ccef21be8bd3f",
+    "wof:geomhash": "e628e8ad885315268332bab06ecaad6e",
     "wof:hierarchy": [
       {
         "building_id": 1159396339,
@@ -58,7 +58,7 @@
     ],
     "wof:id": 1159396189,
     "wof:label": "Pier G (1974~ - 1979~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "Pier G",
     "wof:parent_id": 1159396169,
     "wof:placetype": "concourse",
@@ -75,10 +75,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38779961266513,
-    37.6125842230245,
-    -122.38639161205437,
-    37.61436402447406
+    -122.3878,
+    37.612584,
+    -122.386392,
+    37.614364
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.386811,37.614364],[-122.386392,37.614234],[-122.387305,37.612584],[-122.3878,37.61281],[-122.386811,37.614364]]]}
 }

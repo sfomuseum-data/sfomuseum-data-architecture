@@ -8,11 +8,11 @@
     "date:inception_upper": "2006-12-31",
     "edtf:cessation": "2011~",
     "edtf:inception": "2006~",
-    "geom:area": 1.0329186506796045e-7,
+    "geom:area": 1.0315650000015428e-7,
     "geom:area_square_m": 1011.733836,
     "geom:bbox": "-122.389363,37.614376,-122.388678,37.614689",
-    "geom:latitude": 37.61453299582842,
-    "geom:longitude": -122.38901990349568,
+    "geom:latitude": 37.61453294852966,
+    "geom:longitude": -122.38902001837015,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -53,7 +53,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880994,
-    "wof:geomhash": "abac090f15706015b2b1f59827bd6cf0",
+    "wof:geomhash": "c18f6e69233e3b253ce924cdc11c0492",
     "wof:hierarchy": [
       {
         "building_id": 1159396337,
@@ -71,7 +71,7 @@
     ],
     "wof:id": 1360516277,
     "wof:label": "A-02 International South Cases (2006~ - 2011~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A-02 International South Cases",
     "wof:parent_id": 1159396147,
     "wof:placetype": "enclosure",
@@ -88,10 +88,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38936306913051,
-    37.61437589351478,
-    -122.38867793122512,
-    37.61468931724495
+    -122.389363,
+    37.614376,
+    -122.388678,
+    37.614689
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.389363,37.614527],[-122.388727,37.614689],[-122.388678,37.614541],[-122.389305,37.614376],[-122.389363,37.614527]]]}
 }

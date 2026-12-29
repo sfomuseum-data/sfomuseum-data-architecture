@@ -10,8 +10,8 @@
     "edtf:inception": "2021-05-25",
     "geom:area": 0,
     "geom:bbox": "-122.383825,37.615284,-122.383825,37.615284",
-    "geom:latitude": 37.615283728182355,
-    "geom:longitude": -122.38382498176018,
+    "geom:latitude": 37.615284,
+    "geom:longitude": -122.383825,
     "iso:country": "US",
     "mz:is_current": 0,
     "sfo:id": "200SC",
@@ -44,7 +44,7 @@
     },
     "wof:country": "US",
     "wof:created": 1622750191,
-    "wof:geomhash": "c529ffeb2faa3e9c654221544966f661",
+    "wof:geomhash": "c901fa3c30815136e9c644d6143cc676",
     "wof:hierarchy": [
       {
         "building_id": 1745882083,
@@ -73,7 +73,7 @@
     ],
     "wof:id": 1745882221,
     "wof:label": "Security Checkpoint C (2021-05-25)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "Security Checkpoint C",
     "wof:parent_id": 1745882195,
     "wof:placetype": "venue",
@@ -89,10 +89,10 @@
     ]
   },
   "bbox": [
-    -122.38382498176018,
-    37.615283728182355,
-    -122.38382498176018,
-    37.615283728182355
+    -122.383825,
+    37.615284,
+    -122.383825,
+    37.615284
   ],
   "geometry": {"type":"Point","coordinates":[-122.383825,37.615284]}
 }

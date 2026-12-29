@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382479,37.616987,-122.382479,37.616987",
-    "geom:latitude": 37.61698685300007,
-    "geom:longitude": -122.38247907699997,
+    "geom:latitude": 37.616987,
+    "geom:longitude": -122.382479,
     "iso:country": "US",
     "lbl:latitude": 37.616987,
     "lbl:longitude": -122.382479,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881133,
-    "wof:geomhash": "6cc076a116304cd4feb24183d54481ee",
+    "wof:geomhash": "7e3d20273655d5366d503c768fc4f5a7",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157701,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "D50A",
     "wof:parent_id": 1159396181,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38247907699997,
-    37.61698685300007,
-    -122.38247907699997,
-    37.61698685300007
+    -122.382479,
+    37.616987,
+    -122.382479,
+    37.616987
   ],
   "geometry": {"type":"Point","coordinates":[-122.382479,37.616987]}
 }

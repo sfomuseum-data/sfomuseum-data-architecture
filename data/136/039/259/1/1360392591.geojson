@@ -8,11 +8,11 @@
     "date:inception_upper": "1988-12-31",
     "edtf:cessation": "2000~",
     "edtf:inception": "1988~",
-    "geom:area": 2.45018776505398e-8,
+    "geom:area": 2.4475499999615162e-8,
     "geom:area_square_m": 239.973087,
     "geom:bbox": "-122.390221,37.620771,-122.389955,37.620957",
-    "geom:latitude": 37.62086428382005,
-    "geom:longitude": -122.39008706282495,
+    "geom:latitude": 37.62086417437846,
+    "geom:longitude": -122.39008701711235,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -54,7 +54,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "02b6f46bac56b7f49b2bf07595678405",
+    "wof:geomhash": "b921974693bacd2e78a6edad46c72f5d",
     "wof:hierarchy": [
       {
         "building_id": 1159554803,
@@ -73,7 +73,7 @@
     ],
     "wof:id": 1360392591,
     "wof:label": "F-04 Gate 87a (1988~ - 2000~)",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F-04 Gate 87a",
     "wof:parent_id": 1159554855,
     "wof:placetype": "enclosure",
@@ -90,10 +90,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39022116651056,
-    37.6207714276922,
-    -122.38995473604777,
-    37.62095712165112
+    -122.390221,
+    37.620771,
+    -122.389955,
+    37.620957
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.390173,37.620957],[-122.389955,37.620863],[-122.389998,37.620771],[-122.390221,37.620866],[-122.390173,37.620957]]]}
 }

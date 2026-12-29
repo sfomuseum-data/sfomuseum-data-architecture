@@ -8,11 +8,11 @@
     "date:inception_upper": "1991-06-01",
     "edtf:cessation": "2000~",
     "edtf:inception": "1991-06-01",
-    "geom:area": 3.265776646586123e-8,
+    "geom:area": 3.2756500000745336e-8,
     "geom:area_square_m": 319.866099,
     "geom:bbox": "-122.387652,37.617564,-122.387379,37.617809",
-    "geom:latitude": 37.61768511229672,
-    "geom:longitude": -122.38751545660425,
+    "geom:latitude": 37.61768535776614,
+    "geom:longitude": -122.38751526178011,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -53,7 +53,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1614286974,
-    "wof:geomhash": "e8ec31080767751c47f8ce8e6030e2fb",
+    "wof:geomhash": "fcb2501ea3c288fda84f93c304028e0d",
     "wof:hierarchy": [
       {
         "building_id": 1159554803,
@@ -71,7 +71,7 @@
     ],
     "wof:id": 1360516171,
     "wof:label": "F-11 Photographs (1991~ - 2000~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F-11 Photographs",
     "wof:parent_id": 1159554821,
     "wof:placetype": "enclosure",
@@ -86,10 +86,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38765198859276,
-    37.61756393756484,
-    -122.38737940033695,
-    37.61780856805083
+    -122.387652,
+    37.617564,
+    -122.387379,
+    37.617809
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.387379,37.617697],[-122.38754,37.617564],[-122.387652,37.617669],[-122.387491,37.617809],[-122.387379,37.617697]]]}
 }

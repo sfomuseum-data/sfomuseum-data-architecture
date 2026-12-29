@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382080,37.615091,-122.382080,37.615091",
-    "geom:latitude": 37.61509077752337,
-    "geom:longitude": -122.38208043468185,
+    "geom:latitude": 37.615091,
+    "geom:longitude": -122.38208,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -45,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881133,
-    "wof:geomhash": "97c83f49c5309b2e7bb90881b69f00a5",
+    "wof:geomhash": "27ebb69b112bed3e1bd2f0c2cd8ed415",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1159157707,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "C45B",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38208043468185,
-    37.61509077752337,
-    -122.38208043468185,
-    37.61509077752337
+    -122.38208,
+    37.615091,
+    -122.38208,
+    37.615091
   ],
   "geometry": {"type":"Point","coordinates":[-122.38208,37.615091]}
 }

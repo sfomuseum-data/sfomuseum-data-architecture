@@ -8,11 +8,11 @@
     "date:inception_upper": "2000-12-31",
     "edtf:cessation": "2006~",
     "edtf:inception": "2000~",
-    "geom:area": 4.871517352000388e-7,
+    "geom:area": 4.873989999941166e-7,
     "geom:area_square_m": 4771.257349,
     "geom:bbox": "-122.387963,37.619573,-122.386992,37.620304",
-    "geom:latitude": 37.61992999943579,
-    "geom:longitude": -122.38749588292009,
+    "geom:latitude": 37.61993009069469,
+    "geom:longitude": -122.38749594360576,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -54,7 +54,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "60782e8a7b0f612aa90ca90930f2983c",
+    "wof:geomhash": "af64587d34b8afa0a0337cb7111caca2",
     "wof:hierarchy": [
       {
         "building_id": 1159396319,
@@ -73,7 +73,7 @@
     ],
     "wof:id": 1360516157,
     "wof:label": "F-05 Terminal 3 Hub (2000~ - 2006~)",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F-05 Terminal 3 Hub",
     "wof:parent_id": 1159396205,
     "wof:placetype": "enclosure",
@@ -90,10 +90,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38796258587749,
-    37.61957300085052,
-    -122.38699223402504,
-    37.62030375965297
+    -122.387963,
+    37.619573,
+    -122.386992,
+    37.620304
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.387483,37.620304],[-122.387196,37.620196],[-122.386992,37.619753],[-122.387483,37.619573],[-122.387615,37.619597],[-122.387867,37.619705],[-122.387963,37.61992],[-122.387771,37.620244],[-122.387483,37.620304]]]}
 }

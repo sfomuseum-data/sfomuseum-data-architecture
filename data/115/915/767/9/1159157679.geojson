@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.393733,37.618289,-122.393733,37.618289",
-    "geom:latitude": 37.61828859769511,
-    "geom:longitude": -122.39373270424866,
+    "geom:latitude": 37.618289,
+    "geom:longitude": -122.393733,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -45,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881130,
-    "wof:geomhash": "5af8b0a9a2cbd3dfdbef8571d99f4981",
+    "wof:geomhash": "dd259faa78fc030ae2eff20749437676",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1159157679,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "G99A",
     "wof:parent_id": 1159157337,
     "wof:placetype": "venue",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39373270424866,
-    37.61828859769511,
-    -122.39373270424866,
-    37.61828859769511
+    -122.393733,
+    37.618289,
+    -122.393733,
+    37.618289
   ],
   "geometry": {"type":"Point","coordinates":[-122.393733,37.618289]}
 }

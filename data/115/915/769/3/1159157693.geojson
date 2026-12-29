@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389333,37.621378,-122.389333,37.621378",
-    "geom:latitude": 37.62137776349693,
-    "geom:longitude": -122.38933315999645,
+    "geom:latitude": 37.621378,
+    "geom:longitude": -122.389333,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -45,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881132,
-    "wof:geomhash": "79234de2abbff91672b44db836eb6b12",
+    "wof:geomhash": "1f735bd2419dd12d9ed6c16041c279b1",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1159157693,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F84D",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38933315999645,
-    37.62137776349693,
-    -122.38933315999645,
-    37.62137776349693
+    -122.389333,
+    37.621378,
+    -122.389333,
+    37.621378
   ],
   "geometry": {"type":"Point","coordinates":[-122.389333,37.621378]}
 }

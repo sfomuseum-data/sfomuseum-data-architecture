@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.393834,37.618723,-122.393834,37.618723",
-    "geom:latitude": 37.6187231113319,
-    "geom:longitude": -122.39383415965848,
+    "geom:latitude": 37.618723,
+    "geom:longitude": -122.393834,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -45,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881148,
-    "wof:geomhash": "b1a06b0e4ed5d99b530b066d156d5fba",
+    "wof:geomhash": "76d837cd2210e951f3e1f0644bb91ade",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1159157827,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "G101",
     "wof:parent_id": 1159157337,
     "wof:placetype": "venue",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39383415965848,
-    37.6187231113319,
-    -122.39383415965848,
-    37.6187231113319
+    -122.393834,
+    37.618723,
+    -122.393834,
+    37.618723
   ],
   "geometry": {"type":"Point","coordinates":[-122.393834,37.618723]}
 }

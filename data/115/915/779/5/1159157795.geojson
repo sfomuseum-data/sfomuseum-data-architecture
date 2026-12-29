@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381258,37.618139,-122.381258,37.618139",
-    "geom:latitude": 37.61813909300002,
-    "geom:longitude": -122.38125792599999,
+    "geom:latitude": 37.618139,
+    "geom:longitude": -122.381258,
     "iso:country": "US",
     "lbl:latitude": 37.618139,
     "lbl:longitude": -122.381258,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881144,
-    "wof:geomhash": "03f7f12fea198585601a310ad902127f",
+    "wof:geomhash": "508c2f9f8244fd7326be36684a0930ae",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157795,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "D56B",
     "wof:parent_id": 1159396181,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38125792599999,
-    37.61813909300002,
-    -122.38125792599999,
-    37.61813909300002
+    -122.381258,
+    37.618139,
+    -122.381258,
+    37.618139
   ],
   "geometry": {"type":"Point","coordinates":[-122.381258,37.618139]}
 }

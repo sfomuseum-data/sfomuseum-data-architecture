@@ -8,11 +8,11 @@
     "date:inception_upper": "2017-12-31",
     "edtf:cessation": "2019-07-23",
     "edtf:inception": "2017~",
-    "geom:area": 4.061792648109991e-8,
+    "geom:area": 4.058100000107909e-8,
     "geom:area_square_m": 397.817241,
     "geom:bbox": "-122.387459,37.620248,-122.387159,37.620563",
-    "geom:latitude": 37.62040377299203,
-    "geom:longitude": -122.38730757726586,
+    "geom:latitude": 37.62040390226953,
+    "geom:longitude": -122.38730760722999,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -57,7 +57,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522859217,
-    "wof:geomhash": "217d31b2ae6bde0de046e19381ed9ec2",
+    "wof:geomhash": "4bd1be084c1418bae951bf47f7c8501e",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -76,7 +76,7 @@
     ],
     "wof:id": 1159157057,
     "wof:label": "F-03 Gate 76 (2017~)",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "3E Gate 76",
     "wof:parent_id": 1159396301,
     "wof:placetype": "enclosure",
@@ -93,10 +93,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38745927810668,
-    37.62024826536221,
-    -122.38715887069702,
-    37.62056269187256
+    -122.387459,
+    37.620248,
+    -122.387159,
+    37.620563
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.387459,37.620282],[-122.387331,37.620248],[-122.387159,37.620529],[-122.387277,37.620563],[-122.387459,37.620282]]]}
 }

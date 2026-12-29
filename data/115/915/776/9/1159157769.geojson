@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.386609,37.620587,-122.386609,37.620587",
-    "geom:latitude": 37.62058716285021,
-    "geom:longitude": -122.38660924296633,
+    "geom:latitude": 37.620587,
+    "geom:longitude": -122.386609,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -45,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881141,
-    "wof:geomhash": "bc92a21cde6bcc01f79e30b2c26ff973",
+    "wof:geomhash": "68d68988c8360a4f8b587ae960f06b91",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1159157769,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F77B",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38660924296633,
-    37.62058716285021,
-    -122.38660924296633,
-    37.62058716285021
+    -122.386609,
+    37.620587,
+    -122.386609,
+    37.620587
   ],
   "geometry": {"type":"Point","coordinates":[-122.386609,37.620587]}
 }

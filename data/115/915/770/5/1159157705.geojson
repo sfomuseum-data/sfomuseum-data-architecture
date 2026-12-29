@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.381363,37.616969,-122.381363,37.616969",
-    "geom:latitude": 37.61696856700007,
-    "geom:longitude": -122.38136307199994,
+    "geom:latitude": 37.616969,
+    "geom:longitude": -122.381363,
     "iso:country": "US",
     "lbl:latitude": 37.616969,
     "lbl:longitude": -122.381363,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881133,
-    "wof:geomhash": "8950701d8dc2851e10c2961ebd8e10ea",
+    "wof:geomhash": "fb6fc387253e3e8eb0027807a1456f2d",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157705,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "D51B",
     "wof:parent_id": 1159396181,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38136307199994,
-    37.61696856700007,
-    -122.38136307199994,
-    37.61696856700007
+    -122.381363,
+    37.616969,
+    -122.381363,
+    37.616969
   ],
   "geometry": {"type":"Point","coordinates":[-122.381363,37.616969]}
 }

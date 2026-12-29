@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385689,37.612223,-122.385689,37.612223",
-    "geom:latitude": 37.61222281100004,
-    "geom:longitude": -122.385688717,
+    "geom:latitude": 37.612223,
+    "geom:longitude": -122.385689,
     "iso:country": "US",
     "lbl:latitude": 37.612223,
     "lbl:longitude": -122.385689,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881152,
-    "wof:geomhash": "6501a79f99130edf5c8789d896281cf9",
+    "wof:geomhash": "492a0a78cf3fbde60df3f34ab0cc1917",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157859,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "B28",
     "wof:parent_id": 1159396217,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.385688717,
-    37.61222281100004,
-    -122.385688717,
-    37.61222281100004
+    -122.385689,
+    37.612223,
+    -122.385689,
+    37.612223
   ],
   "geometry": {"type":"Point","coordinates":[-122.385689,37.612223]}
 }

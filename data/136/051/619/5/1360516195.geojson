@@ -8,11 +8,11 @@
     "date:inception_upper": "2006-12-31",
     "edtf:cessation": "2011~",
     "edtf:inception": "2006~",
-    "geom:area": 7.930629916109927e-8,
+    "geom:area": 7.927300000437813e-8,
     "geom:area_square_m": 776.781935,
     "geom:bbox": "-122.389278,37.615745,-122.388989,37.616307",
-    "geom:latitude": 37.61602910736223,
-    "geom:longitude": -122.3891310124426,
+    "geom:latitude": 37.616028988331465,
+    "geom:longitude": -122.38913108049819,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -53,7 +53,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "878332e1fe368191e7bde127d3f4d6da",
+    "wof:geomhash": "4e55aaa3279d723512ca8d69a2909a25",
     "wof:hierarchy": [
       {
         "building_id": 1159396337,
@@ -71,7 +71,7 @@
     ],
     "wof:id": 1360516195,
     "wof:label": "G-01 International North Wall (2006~ - 2011~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "G-01 International North Wall",
     "wof:parent_id": 1159396147,
     "wof:placetype": "enclosure",
@@ -88,10 +88,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38927830980201,
-    37.61574493516543,
-    -122.38898871946266,
-    37.61630680776388
+    -122.389278,
+    37.615745,
+    -122.388989,
+    37.616307
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.389278,37.616264],[-122.38913,37.616307],[-122.388989,37.61578],[-122.389122,37.615745],[-122.389278,37.616264]]]}
 }

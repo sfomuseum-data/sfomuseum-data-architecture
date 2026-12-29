@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.390410,37.611798,-122.390410,37.611798",
-    "geom:latitude": 37.61179813892854,
-    "geom:longitude": -122.39041000317103,
+    "geom:latitude": 37.611798,
+    "geom:longitude": -122.39041,
     "iso:country": "US",
     "lbl:latitude": 37.611747,
     "lbl:longitude": -122.39043,
@@ -54,7 +54,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1612910016,
-    "wof:geomhash": "d632cc02748fddbd8bdd846b4a2de5fb",
+    "wof:geomhash": "3e85337a6cec0b25b8bd3bf6e9fe5bca",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -83,7 +83,7 @@
     ],
     "wof:id": 1729792635,
     "wof:label": "A12 (2020-~05)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A12",
     "wof:parent_id": 1729792581,
     "wof:placetype": "venue",
@@ -101,10 +101,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39041000317103,
-    37.61179813892854,
-    -122.39041000317103,
-    37.61179813892854
+    -122.39041,
+    37.611798,
+    -122.39041,
+    37.611798
   ],
   "geometry": {"type":"Point","coordinates":[-122.39041,37.611798]}
 }

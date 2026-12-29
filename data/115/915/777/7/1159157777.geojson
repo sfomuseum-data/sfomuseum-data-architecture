@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.390247,37.617615,-122.390247,37.617615",
-    "geom:latitude": 37.61761483900005,
-    "geom:longitude": -122.39024693399995,
+    "geom:latitude": 37.617615,
+    "geom:longitude": -122.390247,
     "iso:country": "US",
     "lbl:latitude": 37.617615,
     "lbl:longitude": -122.390247,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881142,
-    "wof:geomhash": "8db597c1a445fad5c19be68ca77b3c38",
+    "wof:geomhash": "772595b4194d31c6a8d0a48cd541b73c",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157777,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "G94",
     "wof:parent_id": 1159157337,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39024693399995,
-    37.61761483900005,
-    -122.39024693399995,
-    37.61761483900005
+    -122.390247,
+    37.617615,
+    -122.390247,
+    37.617615
   ],
   "geometry": {"type":"Point","coordinates":[-122.390247,37.617615]}
 }

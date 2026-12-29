@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382707,37.614759,-122.382707,37.614759",
-    "geom:latitude": 37.61475918600007,
-    "geom:longitude": -122.382706558,
+    "geom:latitude": 37.614759,
+    "geom:longitude": -122.382707,
     "iso:country": "US",
     "lbl:latitude": 37.614759,
     "lbl:longitude": -122.382707,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881128,
-    "wof:geomhash": "3f2d73465482635ce3aafd8550bf00bb",
+    "wof:geomhash": "6782be94ace6a730d810cdb771cc964e",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157661,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "C44",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.382706558,
-    37.61475918600007,
-    -122.382706558,
-    37.61475918600007
+    -122.382707,
+    37.614759,
+    -122.382707,
+    37.614759
   ],
   "geometry": {"type":"Point","coordinates":[-122.382707,37.614759]}
 }

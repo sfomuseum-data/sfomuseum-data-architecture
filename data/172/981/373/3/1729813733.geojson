@@ -8,11 +8,11 @@
     "date:inception_upper": "2020-05-31",
     "edtf:cessation": "2021-05-25",
     "edtf:inception": "2020-~05",
-    "geom:area": 9.417291349028511e-10,
+    "geom:area": 9.505000001955517e-10,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387938,37.614487,-122.387886,37.614517",
-    "geom:latitude": 37.614502386613836,
-    "geom:longitude": -122.3879113760689,
+    "geom:latitude": 37.614502283359634,
+    "geom:longitude": -122.38791155163949,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -50,7 +50,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1612561837,
-    "wof:geomhash": "65086687fb1ec7c8a8ccb2189c4d6c38",
+    "wof:geomhash": "f2bbc5312dfedc5ff7a6547b418717e4",
     "wof:hierarchy": [
       {
         "arcade_id": 1729813675,
@@ -82,7 +82,7 @@
     ],
     "wof:id": 1729813733,
     "wof:label": "AML Aviation Museum Perimeter 08 (2020-~05)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "AML 08 AML Perimeter",
     "wof:parent_id": 1729813675,
     "wof:placetype": "enclosure",
@@ -100,10 +100,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38793805241586,
-    37.614487438907396,
-    -122.38788574934006,
-    37.61451718431719
+    -122.387938,
+    37.614487,
+    -122.387886,
+    37.614517
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.387926,37.614487],[-122.387886,37.614497],[-122.387895,37.614517],[-122.387938,37.614508],[-122.387926,37.614487]]]}
 }

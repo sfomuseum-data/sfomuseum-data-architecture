@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383607,37.615131,-122.383607,37.615131",
-    "geom:latitude": 37.61513098900008,
-    "geom:longitude": -122.38360738099999,
+    "geom:latitude": 37.615131,
+    "geom:longitude": -122.383607,
     "iso:country": "US",
     "lbl:latitude": 37.615131,
     "lbl:longitude": -122.383607,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881152,
-    "wof:geomhash": "77b971b49f973b00b68767709999c34b",
+    "wof:geomhash": "04de7fdee105f780d5df50fd5274650e",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157857,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "C40",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38360738099999,
-    37.61513098900008,
-    -122.38360738099999,
-    37.61513098900008
+    -122.383607,
+    37.615131,
+    -122.383607,
+    37.615131
   ],
   "geometry": {"type":"Point","coordinates":[-122.383607,37.615131]}
 }

@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387813,37.620244,-122.387813,37.620244",
-    "geom:latitude": 37.62024409800006,
-    "geom:longitude": -122.38781264899995,
+    "geom:latitude": 37.620244,
+    "geom:longitude": -122.387813,
     "iso:country": "US",
     "lbl:latitude": 37.620244,
     "lbl:longitude": -122.387813,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881148,
-    "wof:geomhash": "410eefc59c2c2cb58f7036c623a1319f",
+    "wof:geomhash": "7fbb97e6aae70834f5fdc62144f27566",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157821,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F80",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38781264899995,
-    37.62024409800006,
-    -122.38781264899995,
-    37.62024409800006
+    -122.387813,
+    37.620244,
+    -122.387813,
+    37.620244
   ],
   "geometry": {"type":"Point","coordinates":[-122.387813,37.620244]}
 }

@@ -8,11 +8,11 @@
     "date:inception_upper": "2011-12-31",
     "edtf:cessation": "2014~",
     "edtf:inception": "2011~",
-    "geom:area": 7.389893918894474e-8,
+    "geom:area": 7.396450000094633e-8,
     "geom:area_square_m": 723.824295,
     "geom:bbox": "-122.389094,37.615158,-122.388791,37.615689",
-    "geom:latitude": 37.61542448763906,
-    "geom:longitude": -122.38894152323134,
+    "geom:latitude": 37.61542458085073,
+    "geom:longitude": -122.38894175881447,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -53,7 +53,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880994,
-    "wof:geomhash": "129a3c26e251a3e9eb9156b62749f869",
+    "wof:geomhash": "4f2b155aef35a1362a92a78da9fb1f0f",
     "wof:hierarchy": [
       {
         "building_id": 1159396333,
@@ -71,7 +71,7 @@
     ],
     "wof:id": 1360516183,
     "wof:label": "A-01 International South Wall (2011~ - 2014~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A-01 International South Wall",
     "wof:parent_id": 1159396159,
     "wof:placetype": "enclosure",
@@ -88,10 +88,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38909356109951,
-    37.61515782199906,
-    -122.38879094366311,
-    37.61568901962578
+    -122.389094,
+    37.615158,
+    -122.388791,
+    37.615689
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.389094,37.615654],[-122.388954,37.615689],[-122.388791,37.615191],[-122.388926,37.615158],[-122.389094,37.615654]]]}
 }

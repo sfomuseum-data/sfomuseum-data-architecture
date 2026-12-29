@@ -8,11 +8,11 @@
     "date:inception_upper": "2006-12-31",
     "edtf:cessation": "2011~",
     "edtf:inception": "2006~",
-    "geom:area": 9.082677833368541e-9,
+    "geom:area": 9.041999999888078e-9,
     "geom:area_square_m": 88.966289,
     "geom:bbox": "-122.385683,37.612513,-122.385525,37.612645",
-    "geom:latitude": 37.612579621116986,
-    "geom:longitude": -122.38560462151302,
+    "geom:latitude": 37.612579503649634,
+    "geom:longitude": -122.38560464919266,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -54,7 +54,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1632788359,
-    "wof:geomhash": "8ccc14cb70374f2c6b2942ac0adf0725",
+    "wof:geomhash": "d3339b686697ff35939cd77226544310",
     "wof:hierarchy": [
       {
         "building_id": 1159396337,
@@ -73,7 +73,7 @@
     ],
     "wof:id": 1360516223,
     "wof:label": "B-03 Gate 36 (2006~ - 2011~)",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "B-03 Gate 36",
     "wof:parent_id": 1159396297,
     "wof:placetype": "enclosure",
@@ -90,10 +90,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38568298094306,
-    37.61251287533349,
-    -122.385524920667,
-    37.61264544201664
+    -122.385683,
+    37.612513,
+    -122.385525,
+    37.612645
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.385683,37.612564],[-122.385563,37.612645],[-122.385525,37.612597],[-122.385647,37.612513],[-122.385683,37.612564]]]}
 }

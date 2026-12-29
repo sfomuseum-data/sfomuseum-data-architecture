@@ -8,11 +8,11 @@
     "date:inception_upper": "2017-12-31",
     "edtf:cessation": "2019-07-23",
     "edtf:inception": "2017~",
-    "geom:area": 4.278393349125345e-8,
+    "geom:area": 4.2702999999139225e-8,
     "geom:area_square_m": 419.044963,
     "geom:bbox": "-122.385020,37.617845,-122.384713,37.618151",
-    "geom:latitude": 37.61799686473213,
-    "geom:longitude": -122.38486442571175,
+    "geom:latitude": 37.61799686233598,
+    "geom:longitude": -122.3848643553068,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -57,7 +57,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522859222,
-    "wof:geomhash": "920978a74889daa2c8f2fedbfcc9909d",
+    "wof:geomhash": "a789cf182272e164509b00d28e86266e",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -75,7 +75,7 @@
     ],
     "wof:id": 1159157063,
     "wof:label": "E-05 E Plaza Meet and Greet (2017~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "3A E Plaza Meet and Greet",
     "wof:parent_id": 1159157307,
     "wof:placetype": "enclosure",
@@ -92,10 +92,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38502046350781,
-    37.61784526262372,
-    -122.3847129280397,
-    37.61815105073121
+    -122.38502,
+    37.617845,
+    -122.384713,
+    37.618151
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.384837,37.618151],[-122.384713,37.618097],[-122.384881,37.617845],[-122.38502,37.617903],[-122.384837,37.618151]]]}
 }

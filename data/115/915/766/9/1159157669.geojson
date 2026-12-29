@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388029,37.618524,-122.388029,37.618524",
-    "geom:latitude": 37.61852428470225,
-    "geom:longitude": -122.38802858470801,
+    "geom:latitude": 37.618524,
+    "geom:longitude": -122.388029,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -45,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881129,
-    "wof:geomhash": "7abc924c82fa639336bd791e9aa77baf",
+    "wof:geomhash": "5c76822dce6b649ff47f81a88e8e40df",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1159157669,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F73A",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38802858470801,
-    37.61852428470225,
-    -122.38802858470801,
-    37.61852428470225
+    -122.388029,
+    37.618524,
+    -122.388029,
+    37.618524
   ],
   "geometry": {"type":"Point","coordinates":[-122.388029,37.618524]}
 }

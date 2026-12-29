@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382263,37.614645,-122.382263,37.614645",
-    "geom:latitude": 37.61464453900004,
-    "geom:longitude": -122.38226306999996,
+    "geom:latitude": 37.614645,
+    "geom:longitude": -122.382263,
     "iso:country": "US",
     "lbl:latitude": 37.614645,
     "lbl:longitude": -122.382263,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881137,
-    "wof:geomhash": "4f5ab35b860c20ada3e42ef3b07338c7",
+    "wof:geomhash": "7c78f261bd5fb8dbcb4cbb9b05da6c2f",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157743,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "C48",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38226306999996,
-    37.61464453900004,
-    -122.38226306999996,
-    37.61464453900004
+    -122.382263,
+    37.614645,
+    -122.382263,
+    37.614645
   ],
   "geometry": {"type":"Point","coordinates":[-122.382263,37.614645]}
 }

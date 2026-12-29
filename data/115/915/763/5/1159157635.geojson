@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389652,37.612893,-122.389652,37.612893",
-    "geom:latitude": 37.61289347300004,
-    "geom:longitude": -122.38965189199996,
+    "geom:latitude": 37.612893,
+    "geom:longitude": -122.389652,
     "iso:country": "US",
     "lbl:latitude": 37.612893,
     "lbl:longitude": -122.389652,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881125,
-    "wof:geomhash": "29f3783aed21b6280723c67660ed65ce",
+    "wof:geomhash": "3019cef17db83a9bd0d4a9bc38a39fa9",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157635,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A6",
     "wof:parent_id": 1159157339,
     "wof:placetype": "venue",
@@ -83,10 +83,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38965189199996,
-    37.61289347300004,
-    -122.38965189199996,
-    37.61289347300004
+    -122.389652,
+    37.612893,
+    -122.389652,
+    37.612893
   ],
   "geometry": {"type":"Point","coordinates":[-122.389652,37.612893]}
 }

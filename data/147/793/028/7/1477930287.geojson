@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389004,37.613871,-122.389004,37.613871",
-    "geom:latitude": 37.61387117600003,
-    "geom:longitude": -122.38900381499997,
+    "geom:latitude": 37.613871,
+    "geom:longitude": -122.389004,
     "iso:country": "US",
     "lbl:latitude": 37.613871,
     "lbl:longitude": -122.389004,
@@ -51,7 +51,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881122,
-    "wof:geomhash": "1f6ab114ea72ea6a75fb2764f8225abd",
+    "wof:geomhash": "5e5e8ecde2821ae6816a5b07a4c3ac96",
     "wof:hierarchy": [
       {
         "building_id": 1477855605,
@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930287,
     "wof:label": "A3 (2019-10)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A3",
     "wof:parent_id": 1477855835,
     "wof:placetype": "venue",
@@ -99,10 +99,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38900381499997,
-    37.61387117600003,
-    -122.38900381499997,
-    37.61387117600003
+    -122.389004,
+    37.613871,
+    -122.389004,
+    37.613871
   ],
   "geometry": {"type":"Point","coordinates":[-122.389004,37.613871]}
 }

@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.390606,37.611466,-122.390606,37.611466",
-    "geom:latitude": 37.61146605900487,
-    "geom:longitude": -122.39060573786148,
+    "geom:latitude": 37.611466,
+    "geom:longitude": -122.390606,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -45,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881122,
-    "wof:geomhash": "f309422ecb48d40d8d72b9d934c859a7",
+    "wof:geomhash": "a497e0af7d105782cbeff9a75848cc91",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1159157603,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A10A",
     "wof:parent_id": 1159157339,
     "wof:placetype": "venue",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39060573786148,
-    37.61146605900487,
-    -122.39060573786148,
-    37.61146605900487
+    -122.390606,
+    37.611466,
+    -122.390606,
+    37.611466
   ],
   "geometry": {"type":"Point","coordinates":[-122.390606,37.611466]}
 }

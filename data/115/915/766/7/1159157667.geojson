@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387685,37.613888,-122.387685,37.613888",
-    "geom:latitude": 37.61388784549403,
-    "geom:longitude": -122.38768482615062,
+    "geom:latitude": 37.613888,
+    "geom:longitude": -122.387685,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -45,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881129,
-    "wof:geomhash": "8f63b56bf1aa0244ecf306d0cf81cb25",
+    "wof:geomhash": "bc4a65631933523cd500323e9989f8f4",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1159157667,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A1B",
     "wof:parent_id": 1159157339,
     "wof:placetype": "venue",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38768482615062,
-    37.61388784549403,
-    -122.38768482615062,
-    37.61388784549403
+    -122.387685,
+    37.613888,
+    -122.387685,
+    37.613888
   ],
   "geometry": {"type":"Point","coordinates":[-122.387685,37.613888]}
 }

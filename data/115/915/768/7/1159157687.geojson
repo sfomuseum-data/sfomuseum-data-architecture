@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.391665,37.618209,-122.391665,37.618209",
-    "geom:latitude": 37.61820891600007,
-    "geom:longitude": -122.39166461499997,
+    "geom:latitude": 37.618209,
+    "geom:longitude": -122.391665,
     "iso:country": "US",
     "lbl:latitude": 37.618209,
     "lbl:longitude": -122.391665,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881131,
-    "wof:geomhash": "ec50bdcb6e846ed8f102e2f1b18e3370",
+    "wof:geomhash": "1b4202da681419c61b6c74b17f1a49cb",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157687,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "G98",
     "wof:parent_id": 1159157337,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39166461499997,
-    37.61820891600007,
-    -122.39166461499997,
-    37.61820891600007
+    -122.391665,
+    37.618209,
+    -122.391665,
+    37.618209
   ],
   "geometry": {"type":"Point","coordinates":[-122.391665,37.618209]}
 }

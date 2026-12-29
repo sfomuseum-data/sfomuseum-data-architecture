@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.390239,37.621076,-122.390239,37.621076",
-    "geom:latitude": 37.62107614600006,
-    "geom:longitude": -122.39023947799996,
+    "geom:latitude": 37.621076,
+    "geom:longitude": -122.390239,
     "iso:country": "US",
     "lbl:latitude": 37.621076,
     "lbl:longitude": -122.390239,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881137,
-    "wof:geomhash": "43c5612c80b2189978038f468d2105b1",
+    "wof:geomhash": "193c2cccd1d4517a21b33352414fc574",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157741,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F90",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39023947799996,
-    37.62107614600006,
-    -122.39023947799996,
-    37.62107614600006
+    -122.390239,
+    37.621076,
+    -122.390239,
+    37.621076
   ],
   "geometry": {"type":"Point","coordinates":[-122.390239,37.621076]}
 }

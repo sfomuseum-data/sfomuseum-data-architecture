@@ -8,11 +8,11 @@
     "date:inception_upper": "1963-12-31",
     "edtf:cessation": "1974~",
     "edtf:inception": "1963~",
-    "geom:area": 8.556693005659569e-7,
+    "geom:area": 8.559975000114912e-7,
     "geom:area_square_m": 8380.708492,
     "geom:bbox": "-122.385146,37.618095,-122.383811,37.619652",
-    "geom:latitude": 37.618875702703626,
-    "geom:longitude": -122.38448182169705,
+    "geom:latitude": 37.618875856918976,
+    "geom:longitude": -122.3844819902599,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_approximate": 1,
@@ -40,7 +40,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1530907277,
-    "wof:geomhash": "ae49921658006f49de80e4242e0cd368",
+    "wof:geomhash": "2cf7bd6bc498c73990e4809bf7d3f7c5",
     "wof:hierarchy": [
       {
         "building_id": 1159396325,
@@ -58,7 +58,7 @@
     ],
     "wof:id": 1159396255,
     "wof:label": "Pier B (1963~ - 1974~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "Pier B",
     "wof:parent_id": 1159396171,
     "wof:placetype": "concourse",
@@ -75,10 +75,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38514552055376,
-    37.61809481310821,
-    -122.38381108377355,
-    37.61965173402951
+    -122.385146,
+    37.618095,
+    -122.383811,
+    37.619652
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.385146,37.618295],[-122.384334,37.619652],[-122.383811,37.619423],[-122.384659,37.618095],[-122.385146,37.618295]]]}
 }

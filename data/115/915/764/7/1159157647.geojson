@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.383949,37.619124,-122.383949,37.619124",
-    "geom:latitude": 37.61912389300005,
-    "geom:longitude": -122.38394896099999,
+    "geom:latitude": 37.619124,
+    "geom:longitude": -122.383949,
     "iso:country": "US",
     "lbl:latitude": 37.619124,
     "lbl:longitude": -122.383949,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881127,
-    "wof:geomhash": "002c2e4ee91a3800ae78a09f4873d3cc",
+    "wof:geomhash": "ae715012a66665cf492700cd998ae50c",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157647,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "E63",
     "wof:parent_id": 1159396267,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38394896099999,
-    37.61912389300005,
-    -122.38394896099999,
-    37.61912389300005
+    -122.383949,
+    37.619124,
+    -122.383949,
+    37.619124
   ],
   "geometry": {"type":"Point","coordinates":[-122.383949,37.619124]}
 }

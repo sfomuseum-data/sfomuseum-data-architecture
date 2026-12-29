@@ -8,11 +8,11 @@
     "date:inception_upper": "2010-12-31",
     "edtf:cessation": "2011~",
     "edtf:inception": "2010~",
-    "geom:area": 8.92775889623372e-9,
+    "geom:area": 8.873500000390757e-9,
     "geom:area_square_m": 87.445228,
     "geom:bbox": "-122.389322,37.615586,-122.389211,37.615703",
-    "geom:latitude": 37.61564469738159,
-    "geom:longitude": -122.38926704301338,
+    "geom:latitude": 37.61564463445465,
+    "geom:longitude": -122.38926678225428,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -53,7 +53,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880994,
-    "wof:geomhash": "0481803993c586ab11e09858cfa153d0",
+    "wof:geomhash": "2b50443b33392c89406c171ffbafdcd4",
     "wof:hierarchy": [
       {
         "building_id": 1159396337,
@@ -71,7 +71,7 @@
     ],
     "wof:id": 1360516205,
     "wof:label": "A-07 International Central Case (2010~ - 2011~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A-07 International Central Case",
     "wof:parent_id": 1159396147,
     "wof:placetype": "enclosure",
@@ -86,10 +86,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38932246533999,
-    37.61558592534954,
-    -122.38921063426066,
-    37.61570299851069
+    -122.389322,
+    37.615586,
+    -122.389211,
+    37.615703
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.389322,37.61568],[-122.389233,37.615703],[-122.389211,37.61561],[-122.389301,37.615586],[-122.389322,37.61568]]]}
 }

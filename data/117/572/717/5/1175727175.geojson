@@ -8,11 +8,11 @@
     "date:inception_upper": "2017-12-31",
     "edtf:cessation": "2019-07-23",
     "edtf:inception": "2017~",
-    "geom:area": 9.846999942209095e-9,
+    "geom:area": 9.860000000063465e-9,
     "geom:area_square_m": 96.445046,
     "geom:bbox": "-122.384528,37.618602,-122.384383,37.618738",
-    "geom:latitude": 37.61866960803538,
-    "geom:longitude": -122.38445430994034,
+    "geom:latitude": 37.61866971264368,
+    "geom:longitude": -122.38445466666667,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -57,7 +57,7 @@
     },
     "wof:country": "US",
     "wof:created": 1632269667,
-    "wof:geomhash": "88e14de3ef92e0dfa167001d6478efb6",
+    "wof:geomhash": "eb5d0869af17e9ca404503d465bd07fb",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -76,7 +76,7 @@
     ],
     "wof:id": 1175727175,
     "wof:label": "E-06 Kid’s Spot Boarding Area E (2017~)",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "3B Kid’s Spot Boarding Area E",
     "wof:parent_id": 1159396267,
     "wof:placetype": "enclosure",
@@ -93,10 +93,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.3845276236534,
-    37.61860175347619,
-    -122.38438278436661,
-    37.61873772487125
+    -122.384528,
+    37.618602,
+    -122.384383,
+    37.618738
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.384383,37.61871],[-122.384453,37.618738],[-122.384528,37.618631],[-122.384453,37.618602],[-122.384383,37.61871]]]}
 }

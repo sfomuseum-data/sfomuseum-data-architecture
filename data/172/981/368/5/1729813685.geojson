@@ -8,10 +8,10 @@
     "date:inception_upper": "2020-05-31",
     "edtf:cessation": "2021-05-25",
     "edtf:inception": "2020-~05",
-    "geom:area": 1.5357189973283578e-9,
+    "geom:area": 1.5355000003182357e-9,
     "geom:bbox": "-122.387838,37.614338,-122.387755,37.614375",
-    "geom:latitude": 37.61435718833335,
-    "geom:longitude": -122.38779703838323,
+    "geom:latitude": 37.614357,
+    "geom:longitude": -122.3877971981982,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -44,7 +44,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1613508484,
-    "wof:geomhash": "89fbe60fca50c2e8968eafd51a5d6152",
+    "wof:geomhash": "5ec792d41b69a96cae590f9d70c7cca9",
     "wof:hierarchy": [
       {
         "arcade_id": 1729813675,
@@ -75,7 +75,7 @@
       }
     ],
     "wof:id": 1729813685,
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "AML 04B AML Special Collections Room",
     "wof:parent_id": 1729813675,
     "wof:placetype": "enclosure",
@@ -91,10 +91,10 @@
     ]
   },
   "bbox": [
-    -122.387838284,
-    37.61433837200002,
-    -122.387755373,
-    37.61437541700002
+    -122.387838,
+    37.614338,
+    -122.387755,
+    37.614375
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.387828,37.614338],[-122.387755,37.614358],[-122.387764,37.614375],[-122.387838,37.614358],[-122.387828,37.614338]]]}
 }

@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385047,37.613332,-122.385047,37.613332",
-    "geom:latitude": 37.61333194900004,
-    "geom:longitude": -122.38504725999996,
+    "geom:latitude": 37.613332,
+    "geom:longitude": -122.385047,
     "iso:country": "US",
     "lbl:latitude": 37.613332,
     "lbl:longitude": -122.385047,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881147,
-    "wof:geomhash": "c9b74f6d1faca9908055bd3114ff943f",
+    "wof:geomhash": "4e265fc5b269a102ca98054e8319521a",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157813,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "B23",
     "wof:parent_id": 1159396217,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38504725999996,
-    37.61333194900004,
-    -122.38504725999996,
-    37.61333194900004
+    -122.385047,
+    37.613332,
+    -122.385047,
+    37.613332
   ],
   "geometry": {"type":"Point","coordinates":[-122.385047,37.613332]}
 }

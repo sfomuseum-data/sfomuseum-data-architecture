@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385902,37.612262,-122.385902,37.612262",
-    "geom:latitude": 37.61226157600004,
-    "geom:longitude": -122.38590228499999,
+    "geom:latitude": 37.612262,
+    "geom:longitude": -122.385902,
     "iso:country": "US",
     "lbl:latitude": 37.612262,
     "lbl:longitude": -122.385902,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881147,
-    "wof:geomhash": "5fd0f1f502d81f1f34776df85f5b23fc",
+    "wof:geomhash": "5741f6ecf28bdc2b85a1d2df6a33a3c3",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157811,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "B27",
     "wof:parent_id": 1159396217,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38590228499999,
-    37.61226157600004,
-    -122.38590228499999,
-    37.61226157600004
+    -122.385902,
+    37.612262,
+    -122.385902,
+    37.612262
   ],
   "geometry": {"type":"Point","coordinates":[-122.385902,37.612262]}
 }

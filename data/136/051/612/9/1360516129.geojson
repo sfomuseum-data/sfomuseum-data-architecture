@@ -8,11 +8,11 @@
     "date:inception_upper": "1983-12-31",
     "edtf:cessation": "1988~",
     "edtf:inception": "1983~",
-    "geom:area": 2.167821072423172e-7,
+    "geom:area": 2.1696150000104105e-7,
     "geom:area_square_m": 2123.229928,
     "geom:bbox": "-122.387489,37.618542,-122.386908,37.619625",
-    "geom:latitude": 37.61908725586695,
-    "geom:longitude": -122.38719725366178,
+    "geom:latitude": 37.619087399474104,
+    "geom:longitude": -122.3871972492055,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -54,7 +54,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "1a13d6dcd3bacbe713a71693333ff659",
+    "wof:geomhash": "88a6b9826a0b5e5fe9c237c73fc2157c",
     "wof:hierarchy": [
       {
         "building_id": 1159554801,
@@ -73,7 +73,7 @@
     ],
     "wof:id": 1360516129,
     "wof:label": "F-02 North Connector (1983~ - 1988~)",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F-02 North Connector",
     "wof:parent_id": 1159554841,
     "wof:placetype": "enclosure",
@@ -90,10 +90,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38748861037539,
-    37.61854158582849,
-    -122.38690848665146,
-    37.6196249494093
+    -122.387489,
+    37.618542,
+    -122.386908,
+    37.619625
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.387489,37.619555],[-122.3873,37.619625],[-122.386908,37.618625],[-122.38709,37.618542],[-122.387489,37.619555]]]}
 }

@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382322,37.614916,-122.382322,37.614916",
-    "geom:latitude": 37.61491612500004,
-    "geom:longitude": -122.38232233599996,
+    "geom:latitude": 37.614916,
+    "geom:longitude": -122.382322,
     "iso:country": "US",
     "lbl:latitude": 37.614916,
     "lbl:longitude": -122.382322,
@@ -42,7 +42,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1547231951,
-    "wof:geomhash": "20b787e68485aa801445e26007d0479f",
+    "wof:geomhash": "3cfae629701dde272d9816027c53f96b",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -60,7 +60,7 @@
       }
     ],
     "wof:id": 1360832519,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "C45",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -73,10 +73,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38232233599996,
-    37.61491612500004,
-    -122.38232233599996,
-    37.61491612500004
+    -122.382322,
+    37.614916,
+    -122.382322,
+    37.614916
   ],
   "geometry": {"type":"Point","coordinates":[-122.382322,37.614916]}
 }

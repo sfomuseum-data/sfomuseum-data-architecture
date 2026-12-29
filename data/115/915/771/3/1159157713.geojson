@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385943,37.612441,-122.385943,37.612441",
-    "geom:latitude": 37.61244138400008,
-    "geom:longitude": -122.38594340599997,
+    "geom:latitude": 37.612441,
+    "geom:longitude": -122.385943,
     "iso:country": "US",
     "lbl:latitude": 37.612441,
     "lbl:longitude": -122.385943,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881134,
-    "wof:geomhash": "ac5fcce86597b90d8ce9f7e7985cc3ee",
+    "wof:geomhash": "fa81e892ee774a0762c448930597433a",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157713,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "B25",
     "wof:parent_id": 1159396217,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38594340599997,
-    37.61244138400008,
-    -122.38594340599997,
-    37.61244138400008
+    -122.385943,
+    37.612441,
+    -122.385943,
+    37.612441
   ],
   "geometry": {"type":"Point","coordinates":[-122.385943,37.612441]}
 }

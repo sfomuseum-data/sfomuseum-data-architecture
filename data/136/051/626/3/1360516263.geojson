@@ -8,11 +8,11 @@
     "date:inception_upper": "2011-12-31",
     "edtf:cessation": "2014~",
     "edtf:inception": "2011~",
-    "geom:area": 8.524727370855516e-9,
+    "geom:area": 8.610000000357061e-9,
     "geom:area_square_m": 83.495225,
     "geom:bbox": "-122.384912,37.617733,-122.384716,37.617842",
-    "geom:latitude": 37.61778741781103,
-    "geom:longitude": -122.38481416647545,
+    "geom:latitude": 37.61778735663957,
+    "geom:longitude": -122.3848138298103,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -54,7 +54,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "2c086a566237c9e804fdd8147ec8fbd0",
+    "wof:geomhash": "59638a350496562cc145246c81c593a3",
     "wof:hierarchy": [
       {
         "building_id": 1159396333,
@@ -72,7 +72,7 @@
     ],
     "wof:id": 1360516263,
     "wof:label": "D-01 Central North Connector (2011~ - 2014~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "D-01 Central North Connector",
     "wof:parent_id": 1159396109,
     "wof:placetype": "enclosure",
@@ -89,10 +89,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38491212714973,
-    37.61773343154442,
-    -122.38471642276095,
-    37.61784176790249
+    -122.384912,
+    37.617733,
+    -122.384716,
+    37.617842
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.384884,37.617842],[-122.384716,37.617772],[-122.384736,37.617733],[-122.384912,37.6178],[-122.384884,37.617842]]]}
 }

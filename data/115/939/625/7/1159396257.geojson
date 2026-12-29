@@ -8,11 +8,11 @@
     "date:inception_upper": "1979-12-31",
     "edtf:cessation": "1981~",
     "edtf:inception": "1979~",
-    "geom:area": 0.000003149225845504292,
+    "geom:area": 0.000003148404000012661,
     "geom:area_square_m": 30845.222246,
     "geom:bbox": "-122.384174,37.615900,-122.380957,37.619015",
-    "geom:latitude": 37.61725048803905,
-    "geom:longitude": -122.38287010861835,
+    "geom:latitude": 37.617250597394055,
+    "geom:longitude": -122.38287024762154,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_approximate": 1,
@@ -40,7 +40,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1530907277,
-    "wof:geomhash": "25174a3eed50789d96a993582c77e707",
+    "wof:geomhash": "ae89d96049d966a5f1b989727ca30f0f",
     "wof:hierarchy": [
       {
         "building_id": 1159396331,
@@ -58,7 +58,7 @@
     ],
     "wof:id": 1159396257,
     "wof:label": "Boarding Area D (1979~ - 1981~)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585717,
     "wof:name": "Boarding Area D",
     "wof:parent_id": 1159396149,
     "wof:placetype": "concourse",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38417387690471,
-    37.61589952095811,
-    -122.38095701026343,
-    37.61901485603146
+    -122.384174,
+    37.6159,
+    -122.380957,
+    37.619015
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.383981,37.616647],[-122.384174,37.617493],[-122.382582,37.619015],[-122.382037,37.618664],[-122.383276,37.617556],[-122.382992,37.616908],[-122.380957,37.616359],[-122.381105,37.6159],[-122.383981,37.616647]]]}
 }

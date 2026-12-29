@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.382965,37.615184,-122.382965,37.615184",
-    "geom:latitude": 37.61518407800003,
-    "geom:longitude": -122.38296513099999,
+    "geom:latitude": 37.615184,
+    "geom:longitude": -122.382965,
     "iso:country": "US",
     "lbl:latitude": 37.615184,
     "lbl:longitude": -122.382965,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881145,
-    "wof:geomhash": "795e09775c564230d4c004aee6bf140b",
+    "wof:geomhash": "10bc67be48937e8bc4d98b7470a56621",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157803,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "C43",
     "wof:parent_id": 1159157323,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38296513099999,
-    37.61518407800003,
-    -122.38296513099999,
-    37.61518407800003
+    -122.382965,
+    37.615184,
+    -122.382965,
+    37.615184
   ],
   "geometry": {"type":"Point","coordinates":[-122.382965,37.615184]}
 }

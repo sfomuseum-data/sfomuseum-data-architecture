@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388394,37.613542,-122.388394,37.613542",
-    "geom:latitude": 37.61354233658997,
-    "geom:longitude": -122.38839403448851,
+    "geom:latitude": 37.613542,
+    "geom:longitude": -122.388394,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -45,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881150,
-    "wof:geomhash": "5b35103be9219dd109d1ba66186bd183",
+    "wof:geomhash": "727c4bc051ecbac688a0e0b2a375dc25",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1159157843,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A3X",
     "wof:parent_id": 1159157339,
     "wof:placetype": "venue",
@@ -76,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38839403448851,
-    37.61354233658997,
-    -122.38839403448851,
-    37.61354233658997
+    -122.388394,
+    37.613542,
+    -122.388394,
+    37.613542
   ],
   "geometry": {"type":"Point","coordinates":[-122.388394,37.613542]}
 }

@@ -6,10 +6,10 @@
     "date:inception_upper": "2024-11-05",
     "edtf:cessation": "..",
     "edtf:inception": "2024-11-05",
-    "geom:area": 1.769438096750237e-8,
+    "geom:area": 1.763049999972132e-8,
     "geom:bbox": "-122.386241,37.613972,-122.385898,37.614056",
-    "geom:latitude": 37.61401952024091,
-    "geom:longitude": -122.3860612175642,
+    "geom:latitude": 37.614019410330584,
+    "geom:longitude": -122.38606105593526,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -44,7 +44,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1731958715,
-    "wof:geomhash": "31ede4b4f8d93c3cb431c7571915e072",
+    "wof:geomhash": "24a79c79f80fed10800331850b58a12b",
     "wof:hierarchy": [
       {
         "building_id": 1947304067,
@@ -73,7 +73,7 @@
     ],
     "wof:id": 1947304389,
     "wof:label": "1C Kids’ Spot (2024-11-05)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585775,
     "wof:name": "1C Kids’ Spot",
     "wof:parent_id": 1947304383,
     "wof:placetype": "enclosure",
@@ -89,10 +89,10 @@
     ]
   },
   "bbox": [
-    -122.38624109199998,
-    37.61397155700001,
-    -122.385897843,
-    37.614056478
+    -122.386241,
+    37.613972,
+    -122.385898,
+    37.614056
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.386241,37.614035],[-122.386113,37.613981],[-122.386092,37.613994],[-122.386022,37.613972],[-122.3859,37.614011],[-122.385898,37.614038],[-122.385977,37.614044],[-122.386191,37.614056],[-122.386241,37.614035]]]}
 }

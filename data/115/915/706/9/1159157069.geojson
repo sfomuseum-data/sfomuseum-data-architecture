@@ -8,11 +8,11 @@
     "date:inception_upper": "2017-12-31",
     "edtf:cessation": "2019-07-23",
     "edtf:inception": "2017~",
-    "geom:area": 2.4936993970542138e-8,
+    "geom:area": 2.4998499999876833e-8,
     "geom:area_square_m": 244.245562,
     "geom:bbox": "-122.381312,37.617448,-122.381124,37.617635",
-    "geom:latitude": 37.61753800404816,
-    "geom:longitude": -122.3812258897383,
+    "geom:latitude": 37.617537971098265,
+    "geom:longitude": -122.3812259971665,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -57,7 +57,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522859223,
-    "wof:geomhash": "ba48b791b0aea04851af88adbc11f885",
+    "wof:geomhash": "32c549dfe887b05ce79f52c18ed3cf8f",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -76,7 +76,7 @@
     ],
     "wof:id": 1159157069,
     "wof:label": "D-14 Kids’ Spot (2017~)",
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "2B Kids’ Spot",
     "wof:parent_id": 1159396181,
     "wof:placetype": "enclosure",
@@ -93,10 +93,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38131165504457,
-    37.61744811116623,
-    -122.38112390041351,
-    37.61763507467127
+    -122.381312,
+    37.617448,
+    -122.381124,
+    37.617635
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.381312,37.617618],[-122.381285,37.617448],[-122.381124,37.617465],[-122.381188,37.617635],[-122.381312,37.617618]]]}
 }

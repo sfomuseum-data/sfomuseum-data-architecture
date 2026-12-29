@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389374,37.620533,-122.389374,37.620533",
-    "geom:latitude": 37.62053280300006,
-    "geom:longitude": -122.38937372899994,
+    "geom:latitude": 37.620533,
+    "geom:longitude": -122.389374,
     "iso:country": "US",
     "lbl:latitude": 37.620533,
     "lbl:longitude": -122.389374,
@@ -50,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881138,
-    "wof:geomhash": "2d359f727433ca3e9634056df86fa8ef",
+    "wof:geomhash": "96ead57a5e98d9c82471e9921b4deaaa",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,7 +68,7 @@
       }
     ],
     "wof:id": 1159157749,
-    "wof:lastmodified": 1798566243,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F85",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38937372899994,
-    37.62053280300006,
-    -122.38937372899994,
-    37.62053280300006
+    -122.389374,
+    37.620533,
+    -122.389374,
+    37.620533
   ],
   "geometry": {"type":"Point","coordinates":[-122.389374,37.620533]}
 }

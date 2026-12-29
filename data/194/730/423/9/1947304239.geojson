@@ -6,11 +6,11 @@
     "date:inception_upper": "2024-11-05",
     "edtf:cessation": "..",
     "edtf:inception": "2024-11-05",
-    "geom:area": 1.5331000655375024e-8,
+    "geom:area": 1.5424999999894353e-8,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388221,37.614437,-122.388009,37.614560",
-    "geom:latitude": 37.614498873469735,
-    "geom:longitude": -122.38811501888834,
+    "geom:latitude": 37.61449888491626,
+    "geom:longitude": -122.38811535276066,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -50,7 +50,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1731958677,
-    "wof:geomhash": "d55636b49fb27e6de6154dda89929d1a",
+    "wof:geomhash": "c2714ca66d6bbd019b2a789023553d33",
     "wof:hierarchy": [
       {
         "arcade_id": 1947304235,
@@ -81,7 +81,7 @@
     ],
     "wof:id": 1947304239,
     "wof:label": "AML Aviation Museum Ceiling 07 (2024-11-05)",
-    "wof:lastmodified": 1798566099,
+    "wof:lastmodified": 1798585775,
     "wof:name": "AML Aviation Museum Ceiling 07",
     "wof:parent_id": 1947304235,
     "wof:placetype": "enclosure",
@@ -98,10 +98,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.388220512121,
-    37.614437418035074,
-    -122.38800872940706,
-    37.61455958966638
+    -122.388221,
+    37.614437,
+    -122.388009,
+    37.61456
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.388038,37.61456],[-122.388221,37.614515],[-122.388192,37.614437],[-122.388009,37.614484],[-122.388038,37.61456]]]}
 }
