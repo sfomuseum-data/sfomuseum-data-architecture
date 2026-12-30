@@ -8,10 +8,10 @@
     "date:inception_upper": "2024-06-17",
     "edtf:cessation": "2021-11-09",
     "edtf:inception": "2024-06-17",
-    "geom:area": 1.1063017792309427e-8,
+    "geom:area": 1.0889999998493339e-8,
     "geom:bbox": "-122.385315,37.614052,-122.384898,37.614160",
-    "geom:latitude": 37.614105592105886,
-    "geom:longitude": -122.38511066563744,
+    "geom:latitude": 37.61410554214876,
+    "geom:longitude": -122.38511050743803,
     "mz:is_current": 0,
     "sfo:level": 2,
     "sfomuseum:gallery_id": 84,
@@ -36,7 +36,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1651002174,
-    "wof:geomhash": "70ba1d33624ee9c6c694712fbae8db3e",
+    "wof:geomhash": "7024cbb2749fd52df0b4348383549269",
     "wof:hierarchy": [
       {
         "building_id": 1763588121,
@@ -64,7 +64,7 @@
       }
     ],
     "wof:id": 1863467025,
-    "wof:lastmodified": 1798595555,
+    "wof:lastmodified": 1798595912,
     "wof:name": "HM03 Sterile Connector",
     "wof:parent_id": 1763588265,
     "wof:placetype": "enclosure",
@@ -72,16 +72,16 @@
       "gallery"
     ],
     "wof:repo": "sfomuseum-data-architecture",
-    "wof:superseded_by": [
+    "wof:superseded_by": [],
+    "wof:supersedes": [
       1763594987
-    ],
-    "wof:supersedes": []
+    ]
   },
   "bbox": [
-    -122.385315106,
-    37.61405197862056,
-    -122.38489826347431,
-    37.6141600593369
+    -122.385315,
+    37.614052,
+    -122.384898,
+    37.61416
   ],
   "geometry": {"type":"Polygon","coordinates":[[[-122.384898,37.61416],[-122.385315,37.614079],[-122.385306,37.614052],[-122.384898,37.614136],[-122.384898,37.61416]]]}
 }

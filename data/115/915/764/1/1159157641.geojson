@@ -79,7 +79,9 @@
     "wof:superseded_by": [
       1477855861
     ],
-    "wof:supersedes": [],
+    "wof:supersedes": [
+    1159157805
+    ],
     "wof:tags": []
   },
   "bbox": [
