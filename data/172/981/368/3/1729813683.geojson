@@ -1,5 +1,5 @@
 {
-  "id": 1477855821,
+  "id": 1729813683,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -8,11 +8,11 @@
     "date:inception_upper": "2020-05-31",
     "edtf:cessation": "2021-05-25",
     "edtf:inception": "2020-~05",
-    "geom:area": 7.47400675258239e-9,
+    "geom:area": 7.441000000085327e-9,
     "geom:area_square_m": 319.866099,
     "geom:bbox": "-122.387721,37.617755,-122.387581,37.617862",
-    "geom:latitude": 37.617806617631246,
-    "geom:longitude": -122.38765054099173,
+    "geom:latitude": 37.6178068778614,
+    "geom:longitude": -122.38765055722797,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -58,7 +58,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522859216,
-    "wof:geomhash": "ecd3c5fb3ce3a0312635c2998ac506db",
+    "wof:geomhash": "bc49a0e6f6f23496dd4fc46d3254f8ea",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -87,7 +87,7 @@
     ],
     "wof:id": 1729813683,
     "wof:label": "F-11 Photographs (2019)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "3J Photographs",
     "wof:parent_id": 1729792699,
     "wof:placetype": "enclosure",
@@ -104,10 +104,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38772132999998,
-    37.61775450699997,
-    -122.38758092900002,
-    37.61786171
+    -122.387721,
+    37.617755,
+    -122.387581,
+    37.617862
   ],
-  "geometry": {"coordinates":[[[-122.38758092900002,37.61779965699998],[-122.38765553000002,37.61786171],[-122.38772132999998,37.61780729100002],[-122.387641986,37.61775450699997],[-122.38758092900002,37.61779965699998]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387581,37.6178],[-122.387656,37.617862],[-122.387721,37.617807],[-122.387642,37.617755],[-122.387581,37.6178]]]}
 }

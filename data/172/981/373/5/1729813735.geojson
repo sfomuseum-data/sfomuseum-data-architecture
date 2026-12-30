@@ -1,5 +1,5 @@
 {
-  "id": 1477855943,
+  "id": 1729813735,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-11-09",
@@ -8,11 +8,11 @@
     "date:inception_upper": "2020-05-31",
     "edtf:cessation": "2021-11-09",
     "edtf:inception": "2020-~05",
-    "geom:area": 2.2335057084105516e-9,
+    "geom:area": 2.247000000082821e-9,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388233,37.614394,-122.388149,37.614440",
-    "geom:latitude": 37.61441704389456,
-    "geom:longitude": -122.38819101441787,
+    "geom:latitude": 37.61441701705978,
+    "geom:longitude": -122.38819080996885,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "DEP",
     "millsfield:wayfinding_kind": "ITB",
@@ -57,9 +57,10 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1612561837,
-    "wof:geomhash": "6b57465d5163b1683ad22634b0d8cc88",
+    "wof:geomhash": "fed3004d34f53f71a1edc25b527075bc",
     "wof:hierarchy": [
       {
+        "arcade_id": 1729813675,
         "building_id": 1729792387,
         "campus_id": 102527513,
         "concourse_id": 1729792679,
@@ -88,7 +89,7 @@
     ],
     "wof:id": 1729813735,
     "wof:label": "AML Aviation Museum Gallery 06a-e (2020-~05)",
-    "wof:lastmodified": 1737577456,
+    "wof:lastmodified": 1798585717,
     "wof:name": "AML 06 AML Photography",
     "wof:parent_id": 1729813675,
     "wof:placetype": "enclosure",
@@ -105,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38823300400382,
-    37.61439396176513,
-    -122.38814938891841,
-    37.61444009422605
+    -122.388233,
+    37.614394,
+    -122.388149,
+    37.61444
   ],
-  "geometry": {"coordinates":[[[-122.38823300400382,37.61442183346027],[-122.38822243198153,37.61439396176513],[-122.38814938891841,37.61441222253091],[-122.38815899984776,37.61444009422605],[-122.38823300400382,37.61442183346027]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.388233,37.614422],[-122.388222,37.614394],[-122.388149,37.614412],[-122.388159,37.61444],[-122.388233,37.614422]]]}
 }

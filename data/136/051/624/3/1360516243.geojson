@@ -8,11 +8,11 @@
     "date:inception_upper": "2014-12-31",
     "edtf:cessation": "2017~",
     "edtf:inception": "2014~",
-    "geom:area": 2.7022633077817508e-8,
+    "geom:area": 2.709299999990903e-8,
     "geom:area_square_m": 264.672959,
     "geom:bbox": "-122.381591,37.617576,-122.381381,37.617733",
-    "geom:latitude": 37.61765503011678,
-    "geom:longitude": -122.3814947421135,
+    "geom:latitude": 37.61765541340321,
+    "geom:longitude": -122.38149473148046,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -48,12 +48,13 @@
       102087579,
       1159396321,
       1159157325,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "9d74c0f74c89d092055aacb3c98aa430",
+    "wof:geomhash": "d2d9c518ff7558cce98912fd9058bed1",
     "wof:hierarchy": [
       {
         "building_id": 1159396321,
@@ -65,13 +66,14 @@
         "enclosure_id": 1360516243,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157325
       }
     ],
     "wof:id": 1360516243,
     "wof:label": "D-13 Kids’ Spot (2014~ - 2017~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "D-13 Kids’ Spot",
     "wof:parent_id": 1159396193,
     "wof:placetype": "enclosure",
@@ -88,10 +90,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38159060478209,
-    37.6175755863343,
-    -122.38138139247893,
-    37.61773280540724
+    -122.381591,
+    37.617576,
+    -122.381381,
+    37.617733
   ],
-  "geometry": {"coordinates":[[[-122.38159060478209,37.61772855624749],[-122.38157987594603,37.6175755863343],[-122.38138139247893,37.61759258300687],[-122.38142430782317,37.61773280540724],[-122.38159060478209,37.61772855624749]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.381591,37.617729],[-122.38158,37.617576],[-122.381381,37.617593],[-122.381424,37.617733],[-122.381591,37.617729]]]}
 }

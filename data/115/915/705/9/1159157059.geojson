@@ -8,11 +8,11 @@
     "date:inception_upper": "2017-12-31",
     "edtf:cessation": "2019-07-23",
     "edtf:inception": "2017~",
-    "geom:area": 2.45018776505398e-8,
+    "geom:area": 2.4475499999615162e-8,
     "geom:area_square_m": 239.973087,
     "geom:bbox": "-122.390221,37.620771,-122.389955,37.620957",
-    "geom:latitude": 37.62086428382005,
-    "geom:longitude": -122.39008706282495,
+    "geom:latitude": 37.62086417437846,
+    "geom:longitude": -122.39008701711235,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -48,7 +48,8 @@
       102087579,
       1159157271,
       1159157307,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -56,7 +57,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522859222,
-    "wof:geomhash": "02b6f46bac56b7f49b2bf07595678405",
+    "wof:geomhash": "b921974693bacd2e78a6edad46c72f5d",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -68,13 +69,14 @@
         "enclosure_id": 1159157059,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157307
       }
     ],
     "wof:id": 1159157059,
     "wof:label": "F-04 Gate 87a (2017~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "3F Gate 87a",
     "wof:parent_id": 1159396301,
     "wof:placetype": "enclosure",
@@ -91,10 +93,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39022116651056,
-    37.6207714276922,
-    -122.38995473604777,
-    37.62095712165112
+    -122.390221,
+    37.620771,
+    -122.389955,
+    37.620957
   ],
-  "geometry": {"coordinates":[[[-122.39017272460823,37.62095712165112],[-122.38995473604777,37.62086292906326],[-122.38999779551649,37.6207714276922],[-122.39022116651056,37.62086562028006],[-122.39017272460823,37.62095712165112]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.390173,37.620957],[-122.389955,37.620863],[-122.389998,37.620771],[-122.390221,37.620866],[-122.390173,37.620957]]]}
 }

@@ -8,11 +8,11 @@
     "date:inception_upper": "1963-12-31",
     "edtf:cessation": "1974~",
     "edtf:inception": "1963~",
-    "geom:area": 0.0000011094192456017362,
+    "geom:area": 0.00000110918399998664,
     "geom:area_square_m": 10866.382308,
     "geom:bbox": "-122.383198,37.615881,-122.380908,37.616909",
-    "geom:latitude": 37.61640181908945,
-    "geom:longitude": -122.38203596044832,
+    "geom:latitude": 37.61640182681082,
+    "geom:longitude": -122.3820360384523,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_approximate": 1,
@@ -34,12 +34,13 @@
       102087579,
       1159396325,
       1159396171,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1530907284,
-    "wof:geomhash": "ef0a24c1bc055f5fcc5293a8b624afe9",
+    "wof:geomhash": "a3fb6c472a3c9cafb125b860c2bee8b3",
     "wof:hierarchy": [
       {
         "building_id": 1159396325,
@@ -50,13 +51,14 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396171
       }
     ],
     "wof:id": 1159396293,
     "wof:label": "Pier D (1963~ - 1974~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "Pier D",
     "wof:parent_id": 1159396171,
     "wof:placetype": "concourse",
@@ -73,10 +75,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38319796417184,
-    37.61588078684665,
-    -122.3809077821301,
-    37.61690924595452
+    -122.383198,
+    37.615881,
+    -122.380908,
+    37.616909
   ],
-  "geometry": {"coordinates":[[[-122.38299960194773,37.61690924595452],[-122.3809077821301,37.61638073402308],[-122.38108811142473,37.61588078684665],[-122.38319796417184,37.61645215477388],[-122.38299960194773,37.61690924595452]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.383,37.616909],[-122.380908,37.616381],[-122.381088,37.615881],[-122.383198,37.616452],[-122.383,37.616909]]]}
 }

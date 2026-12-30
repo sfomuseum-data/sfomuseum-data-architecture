@@ -82,7 +82,7 @@
     ],
     "wof:id": 1763588377,
     "wof:label": "A4 (2021-11-09)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A4",
     "wof:parent_id": 1763588371,
     "wof:placetype": "venue",
@@ -93,7 +93,9 @@
     "wof:superseded_by": [
       1763588407
     ],
-    "wof:supersedes": [],
+    "wof:supersedes": [
+      1745882341
+    ],
     "wof:tags": []
   },
   "bbox": [
@@ -102,5 +104,5 @@
     -122.38888665794431,
     37.61377095032846
   ],
-  "geometry": {"coordinates":[-122.38888665794431,37.61377095032846],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.388887,37.613771]}
 }

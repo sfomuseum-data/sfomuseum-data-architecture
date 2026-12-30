@@ -8,11 +8,11 @@
     "date:inception_upper": "2019-07-23",
     "edtf:cessation": "2020-~05",
     "edtf:inception": "2019-07-23",
-    "geom:area": 1.767551815340439e-9,
+    "geom:area": 1.7800000002418141e-9,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387754,37.614367,-122.387678,37.614409",
-    "geom:latitude": 37.61438704894156,
-    "geom:longitude": -122.38771606556722,
+    "geom:latitude": 37.61438720149813,
+    "geom:longitude": -122.38771608089887,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -50,9 +50,10 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1612561837,
-    "wof:geomhash": "df14de6c63ff64a9a14ea6a005ec8417",
+    "wof:geomhash": "40c0f5f621c37bca8876a9f8a0142544",
     "wof:hierarchy": [
       {
+        "arcade_id": 1477855937,
         "building_id": 1477855605,
         "campus_id": 102527513,
         "concourse_id": 1477855927,
@@ -81,7 +82,7 @@
     ],
     "wof:id": 1477855949,
     "wof:label": "AML Aviation Museum Gallery 01 (2019)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798585717,
     "wof:name": "AML Aviation Museum Gallery 01",
     "wof:parent_id": 1477855937,
     "wof:placetype": "enclosure",
@@ -98,10 +99,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38775360900001,
-    37.614366597000014,
-    -122.38767775399998,
-    37.61440893399998
+    -122.387754,
+    37.614367,
+    -122.387678,
+    37.614409
   ],
-  "geometry": {"coordinates":[[[-122.38774126099997,37.614366597000014],[-122.38767775399998,37.61438247299998],[-122.38769539499998,37.61440893399998],[-122.38775360900001,37.61438952899999],[-122.38774126099997,37.614366597000014]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387741,37.614367],[-122.387678,37.614382],[-122.387695,37.614409],[-122.387754,37.61439],[-122.387741,37.614367]]]}
 }

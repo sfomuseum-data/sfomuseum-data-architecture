@@ -1,5 +1,5 @@
 {
-  "id": 1477855663,
+  "id": 1729837319,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -8,11 +8,11 @@
     "date:inception_upper": "2020-05-31",
     "edtf:cessation": "2021-05-25",
     "edtf:inception": "2020-~05",
-    "geom:area": 1.6818360700512104e-8,
+    "geom:area": 1.6778500000470795e-8,
     "geom:area_square_m": 467.367672,
     "geom:bbox": "-122.384482,37.614816,-122.384281,37.614973",
-    "geom:latitude": 37.61489427207149,
-    "geom:longitude": -122.38437920019275,
+    "geom:latitude": 37.614894522951,
+    "geom:longitude": -122.38437908440366,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -58,7 +58,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522859223,
-    "wof:geomhash": "07f776ed049a5a12ba62a85755ff2b1d",
+    "wof:geomhash": "856a7504508c6cc25246edc69bc10f0f",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -87,7 +87,7 @@
     ],
     "wof:id": 1729837319,
     "wof:label": "C-05 Terminal One Lower Gallery (2020-~05)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "1J Terminal One Lower Gallery",
     "wof:parent_id": 1729792483,
     "wof:placetype": "enclosure",
@@ -104,10 +104,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38448221599998,
-    37.61481555099999,
-    -122.38428104899998,
-    37.614972647
+    -122.384482,
+    37.614816,
+    -122.384281,
+    37.614973
   ],
-  "geometry": {"coordinates":[[[-122.38439523599999,37.614972647],[-122.38448221599998,37.61487066199999],[-122.38435514000003,37.61481555099999],[-122.38428104899998,37.61492139500001],[-122.38439523599999,37.614972647]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384395,37.614973],[-122.384482,37.614871],[-122.384355,37.614816],[-122.384281,37.614921],[-122.384395,37.614973]]]}
 }

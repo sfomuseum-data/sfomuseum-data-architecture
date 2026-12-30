@@ -1,5 +1,5 @@
 {
-  "id": 1360541701,
+  "id": 1360541703,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2017-01-01",
@@ -41,7 +41,8 @@
       102087579,
       85688637,
       1159396321,
-      1159396153
+      1159396153,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -57,13 +58,14 @@
         "enclosure_id": 1360541703,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396153
       }
     ],
     "wof:id": 1360541703,
     "wof:label": "AML Aviation Museum Gallery 04b Special Collections Room (2017~ - 2017-06-23)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "AML Aviation Museum Gallery 04b Special Collections Room",
     "wof:parent_id": 1159396153,
     "wof:placetype": "enclosure",
@@ -86,5 +88,5 @@
     -122.387939,
     37.614512
   ],
-  "geometry": {"coordinates":[-122.387939,37.614512],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387939,37.614512]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477855831,
+  "id": 1729813679,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -8,11 +8,11 @@
     "date:inception_upper": "2020-05-31",
     "edtf:cessation": "2021-05-25",
     "edtf:inception": "2020-~05",
-    "geom:area": 3.276854736654529e-8,
+    "geom:area": 3.2459499998937464e-8,
     "geom:area_square_m": 781.898465,
     "geom:bbox": "-122.388824,37.616794,-122.388232,37.616988",
-    "geom:latitude": 37.61689110703526,
-    "geom:longitude": -122.38853385581962,
+    "geom:latitude": 37.616891136405876,
+    "geom:longitude": -122.38853385297062,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -59,7 +59,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522946182,
-    "wof:geomhash": "37d463663f9e9cc4ce14ae0e96568fe4",
+    "wof:geomhash": "413ddaa275fa262fc6fc9f35613f6b8f",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -88,7 +88,7 @@
     ],
     "wof:id": 1729813679,
     "wof:label": "F-12 Student Art (2019)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "3K Aviation Photographs",
     "wof:parent_id": 1729792577,
     "wof:placetype": "enclosure",
@@ -105,10 +105,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38882439600002,
-    37.616793949,
-    -122.38823167100003,
-    37.61698799599998
+    -122.388824,
+    37.616794,
+    -122.388232,
+    37.616988
   ],
-  "geometry": {"coordinates":[[[-122.38882439600002,37.616850398999986],[-122.38880675500002,37.616793949],[-122.38823167100003,37.616938602000005],[-122.388245783,37.61698799599998],[-122.38882439600002,37.616850398999986]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.388824,37.61685],[-122.388807,37.616794],[-122.388232,37.616939],[-122.388246,37.616988],[-122.388824,37.61685]]]}
 }

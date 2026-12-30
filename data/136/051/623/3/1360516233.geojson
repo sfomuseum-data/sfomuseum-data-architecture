@@ -8,11 +8,11 @@
     "date:inception_upper": "2006-12-31",
     "edtf:cessation": "2011~",
     "edtf:inception": "2006~",
-    "geom:area": 4.771559468654846e-8,
+    "geom:area": 4.774950000004641e-8,
     "geom:area_square_m": 467.367672,
     "geom:bbox": "-122.384636,37.614683,-122.384248,37.614973",
-    "geom:latitude": 37.614828422481345,
-    "geom:longitude": -122.38444211236417,
+    "geom:latitude": 37.614828332715526,
+    "geom:longitude": -122.38444233241187,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -47,12 +47,13 @@
       102087579,
       1159396337,
       1159396139,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "658711f693f674327bdd131669f34e02",
+    "wof:geomhash": "b485e1d03798c21af869ecc6876f0a6f",
     "wof:hierarchy": [
       {
         "building_id": 1159396337,
@@ -63,13 +64,14 @@
         "enclosure_id": 1360516233,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396139
       }
     ],
     "wof:id": 1360516233,
     "wof:label": "C-05 Terminal One Lower Gallery (2006~ - 2011~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "C-05 Terminal One Lower Gallery",
     "wof:parent_id": 1159396139,
     "wof:placetype": "enclosure",
@@ -86,10 +88,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38463583616665,
-    37.6146833178903,
-    -122.38424752549868,
-    37.61497264740772
+    -122.384636,
+    37.614683,
+    -122.384248,
+    37.614973
   ],
-  "geometry": {"coordinates":[[[-122.38439523583112,37.61497264740772],[-122.38424752549868,37.61491325871727],[-122.38438305353564,37.61478077625407],[-122.38452010435968,37.6146833178903],[-122.38463583616665,37.61473813821992],[-122.38439523583112,37.61497264740772]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384395,37.614973],[-122.384248,37.614913],[-122.384383,37.614781],[-122.38452,37.614683],[-122.384636,37.614738],[-122.384395,37.614973]]]}
 }

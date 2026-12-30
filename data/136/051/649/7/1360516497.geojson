@@ -47,7 +47,8 @@
       102087579,
       1159554803,
       1159554829,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -66,13 +67,14 @@
         "enclosure_id": 1360516497,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554829
       }
     ],
     "wof:id": 1360516497,
     "wof:label": "D-10 Central Cases (Currency Exchange) (1988~ - 1991-12-19)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "D-10 Central Cases (Currency Exchange)",
     "wof:parent_id": 1159554829,
     "wof:placetype": "enclosure",
@@ -92,5 +94,5 @@
     -122.38274,
     37.617227
   ],
-  "geometry": {"coordinates":[-122.38274,37.617227],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.38274,37.617227]}
 }

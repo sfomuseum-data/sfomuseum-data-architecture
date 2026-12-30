@@ -1,5 +1,5 @@
 {
-  "id": 1477855955,
+  "id": 1914589513,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2024-06-17",
@@ -8,11 +8,11 @@
     "date:inception_upper": "2021-11-09",
     "edtf:cessation": "2024-06-17",
     "edtf:inception": "2021-11-09",
-    "geom:area": 1.9143674858710635e-9,
+    "geom:area": 1.8925000001853346e-9,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388150,37.614414,-122.388078,37.614457",
-    "geom:latitude": 37.614435579369285,
-    "geom:longitude": -122.38811414961698,
+    "geom:latitude": 37.61443547538529,
+    "geom:longitude": -122.38811419700572,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "DEP",
     "millsfield:wayfinding_kind": "ITB",
@@ -57,7 +57,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1612561837,
-    "wof:geomhash": "4c7caede5467af52734bcbc8f931293b",
+    "wof:geomhash": "9b63937d75453a452506f65253622ef9",
     "wof:hierarchy": [
       {
         "arcade_id": 1863481173,
@@ -90,7 +90,7 @@
     ],
     "wof:id": 1914589513,
     "wof:label": "AML 05 AML Book Show (2021-11-09)",
-    "wof:lastmodified": 1737577456,
+    "wof:lastmodified": 1798585775,
     "wof:name": "AML 05 AML Book Show",
     "wof:parent_id": 1863481173,
     "wof:placetype": "enclosure",
@@ -107,10 +107,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38815035001134,
-    37.61441414471678,
-    -122.38807826804116,
-    37.614457393898896
+    -122.38815,
+    37.614414,
+    -122.388078,
+    37.614457
   ],
-  "geometry": {"coordinates":[[[-122.38815035001134,37.61444201641192],[-122.38814073908199,37.61441414471678],[-122.38807826804116,37.61442856111082],[-122.38808787897052,37.614457393898896],[-122.38815035001134,37.61444201641192]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.38815,37.614442],[-122.388141,37.614414],[-122.388078,37.614429],[-122.388088,37.614457],[-122.38815,37.614442]]]}
 }

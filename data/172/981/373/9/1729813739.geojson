@@ -1,5 +1,5 @@
 {
-  "id": 1477855947,
+  "id": 1729813739,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-11-09",
@@ -8,11 +8,11 @@
     "date:inception_upper": "2020-05-31",
     "edtf:cessation": "2021-11-09",
     "edtf:inception": "2020-~05",
-    "geom:area": 6.040995589665806e-10,
+    "geom:area": 6.029999999998183e-10,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388018,37.614477,-122.387988,37.614514",
-    "geom:latitude": 37.61449504184901,
-    "geom:longitude": -122.38800316685777,
+    "geom:latitude": 37.61449515644002,
+    "geom:longitude": -122.38800316749587,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "DEP",
     "millsfield:wayfinding_kind": "ITB",
@@ -57,9 +57,10 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1612561837,
-    "wof:geomhash": "5396c6fbed91827767e5755b3a97e947",
+    "wof:geomhash": "bc9bb6dbfceed8a14282d42013195ce9",
     "wof:hierarchy": [
       {
+        "arcade_id": 1729813675,
         "building_id": 1729792387,
         "campus_id": 102527513,
         "concourse_id": 1729792679,
@@ -88,7 +89,7 @@
     ],
     "wof:id": 1729813739,
     "wof:label": "AML Aviation Museum Gallery 02 (2020-~05)",
-    "wof:lastmodified": 1737577456,
+    "wof:lastmodified": 1798585717,
     "wof:name": "AML 02 AML Back Gallery",
     "wof:parent_id": 1729813675,
     "wof:placetype": "enclosure",
@@ -105,10 +106,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38801771918621,
-    37.61447661575761,
-    -122.3879879253052,
-    37.61451409838211
+    -122.388018,
+    37.614477,
+    -122.387988,
+    37.614514
   ],
-  "geometry": {"coordinates":[[[-122.38800522497804,37.61447661575761],[-122.3879879253052,37.61447949903642],[-122.38800234169923,37.61451409838211],[-122.38801771918621,37.6145112151033],[-122.38800522497804,37.61447661575761]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.388005,37.614477],[-122.387988,37.614479],[-122.388002,37.614514],[-122.388018,37.614511],[-122.388005,37.614477]]]}
 }

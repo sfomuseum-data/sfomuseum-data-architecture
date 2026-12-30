@@ -8,11 +8,11 @@
     "date:inception_upper": "2011-12-31",
     "edtf:cessation": "2014~",
     "edtf:inception": "2011~",
-    "geom:area": 9.417291349028511e-10,
+    "geom:area": 9.505000001955517e-10,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387938,37.614487,-122.387886,37.614517",
-    "geom:latitude": 37.614502386613836,
-    "geom:longitude": -122.3879113760689,
+    "geom:latitude": 37.614502283359634,
+    "geom:longitude": -122.38791155163949,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -42,14 +42,16 @@
       102087579,
       1159396333,
       1159396159,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1622834014,
-    "wof:geomhash": "65086687fb1ec7c8a8ccb2189c4d6c38",
+    "wof:geomhash": "f2bbc5312dfedc5ff7a6547b418717e4",
     "wof:hierarchy": [
       {
+        "arcade_id": 1360521565,
         "building_id": 1159396333,
         "campus_id": 102527513,
         "continent_id": 102191575,
@@ -58,6 +60,7 @@
         "enclosure_id": 1360541689,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1360521565,
         "wing_id": 1159396159
@@ -65,7 +68,7 @@
     ],
     "wof:id": 1360541689,
     "wof:label": "AML Aviation Museum Perimeter 08 (2011~ - 2014~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566243,
     "wof:name": "AML Aviation Museum Perimeter 08",
     "wof:parent_id": 1360521565,
     "wof:placetype": "enclosure",
@@ -82,10 +85,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38793805241586,
-    37.614487438907396,
-    -122.38788574934006,
-    37.61451718431719
+    -122.387938,
+    37.614487,
+    -122.387886,
+    37.614517
   ],
-  "geometry": {"coordinates":[[[-122.38792598247528,37.614487438907396],[-122.38788574934006,37.61449699993328],[-122.3878951370716,37.61451718431719],[-122.38793805241586,37.614507623293896],[-122.38792598247528,37.614487438907396]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387926,37.614487],[-122.387886,37.614497],[-122.387895,37.614517],[-122.387938,37.614508],[-122.387926,37.614487]]]}
 }

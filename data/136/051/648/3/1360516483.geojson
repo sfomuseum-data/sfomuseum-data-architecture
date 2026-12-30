@@ -47,7 +47,8 @@
       102087579,
       1159396321,
       1159396151,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -66,13 +67,14 @@
         "enclosure_id": 1360516483,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396151
       }
     ],
     "wof:id": 1360516483,
     "wof:label": "A-03 Entrance Lobby A (2014~ - 2015-09-22)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "A-03 Entrance Lobby A",
     "wof:parent_id": 1159396151,
     "wof:placetype": "enclosure",
@@ -92,5 +94,5 @@
     -122.385472,
     37.613926
   ],
-  "geometry": {"coordinates":[-122.385472,37.613926],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385472,37.613926]}
 }

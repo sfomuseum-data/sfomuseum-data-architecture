@@ -8,11 +8,11 @@
     "date:inception_upper": "2011-12-31",
     "edtf:cessation": "2014~",
     "edtf:inception": "2011~",
-    "geom:area": 2.167821072423172e-7,
+    "geom:area": 2.1696150000104105e-7,
     "geom:area_square_m": 2123.229928,
     "geom:bbox": "-122.387489,37.618542,-122.386908,37.619625",
-    "geom:latitude": 37.61908725586695,
-    "geom:longitude": -122.38719725366178,
+    "geom:latitude": 37.619087399474104,
+    "geom:longitude": -122.3871972492055,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -48,12 +48,13 @@
       102087579,
       1159396333,
       1159396141,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "1a13d6dcd3bacbe713a71693333ff659",
+    "wof:geomhash": "88a6b9826a0b5e5fe9c237c73fc2157c",
     "wof:hierarchy": [
       {
         "building_id": 1159396333,
@@ -65,13 +66,14 @@
         "enclosure_id": 1360516121,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396141
       }
     ],
     "wof:id": 1360516121,
     "wof:label": "F-02 North Connector (2011~ - 2014~)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F-02 North Connector",
     "wof:parent_id": 1159396295,
     "wof:placetype": "enclosure",
@@ -88,10 +90,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38748861037539,
-    37.61854158582849,
-    -122.38690848665146,
-    37.6196249494093
+    -122.387489,
+    37.618542,
+    -122.386908,
+    37.619625
   ],
-  "geometry": {"coordinates":[[[-122.38748861037539,37.61955505498473],[-122.38729989542905,37.6196249494093],[-122.38690848665146,37.61862545913797],[-122.38709021215534,37.61854158582849],[-122.38748861037539,37.61955505498473]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387489,37.619555],[-122.3873,37.619625],[-122.386908,37.618625],[-122.38709,37.618542],[-122.387489,37.619555]]]}
 }

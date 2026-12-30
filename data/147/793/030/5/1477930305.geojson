@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389912,37.611565,-122.389912,37.611565",
-    "geom:latitude": 37.61156489300004,
-    "geom:longitude": -122.38991190399997,
+    "geom:latitude": 37.611565,
+    "geom:longitude": -122.389912,
     "iso:country": "US",
     "lbl:latitude": 37.611565,
     "lbl:longitude": -122.389912,
@@ -51,7 +51,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881125,
-    "wof:geomhash": "fb1d068e0d84200aaaf7f58bab30876a",
+    "wof:geomhash": "85f34ffdc7375f6462ccffdb719288b0",
     "wof:hierarchy": [
       {
         "building_id": 1477855605,
@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930305,
     "wof:label": "A11 (2019-10)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A11",
     "wof:parent_id": 1477855835,
     "wof:placetype": "venue",
@@ -92,16 +92,19 @@
       1729792633
     ],
     "wof:supersedes": [
+      1477855839,
       1477855875,
-      1477855839
+      1729792597,
+      1729792603,
+      1745882353
     ],
     "wof:tags": []
   },
   "bbox": [
-    -122.38991190399997,
-    37.61156489300004,
-    -122.38991190399997,
-    37.61156489300004
+    -122.389912,
+    37.611565,
+    -122.389912,
+    37.611565
   ],
-  "geometry": {"coordinates":[-122.38991190399997,37.61156489300004],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389912,37.611565]}
 }

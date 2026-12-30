@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389182,37.620818,-122.389182,37.620818",
-    "geom:latitude": 37.62081757100003,
-    "geom:longitude": -122.38918191899995,
+    "geom:latitude": 37.620818,
+    "geom:longitude": -122.389182,
     "iso:country": "US",
     "lbl:latitude": 37.620818,
     "lbl:longitude": -122.389182,
@@ -36,12 +36,13 @@
       102087579,
       1159157271,
       1159157307,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1547231953,
-    "wof:geomhash": "f43cfce163e1eb4b3b7255db8cde6bb5",
+    "wof:geomhash": "ffc484fc213da1bc7b65f198325e2adc",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -52,13 +53,14 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1360832521,
         "wing_id": 1159157307
       }
     ],
     "wof:id": 1360832521,
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F84",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -71,10 +73,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38918191899995,
-    37.62081757100003,
-    -122.38918191899995,
-    37.62081757100003
+    -122.389182,
+    37.620818,
+    -122.389182,
+    37.620818
   ],
-  "geometry": {"coordinates":[-122.38918191899995,37.62081757100003],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389182,37.620818]}
 }

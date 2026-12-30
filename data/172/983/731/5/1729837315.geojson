@@ -1,5 +1,5 @@
 {
-  "id": 1729813687,
+  "id": 1729837315,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-05-25",
@@ -8,10 +8,10 @@
     "date:inception_upper": "2020-05-31",
     "edtf:cessation": "2021-05-25",
     "edtf:inception": "2020-~05",
-    "geom:area": 5.066304348379938e-8,
+    "geom:area": 5.0864000000079527e-8,
     "geom:bbox": "-122.385051,37.612637,-122.384714,37.612921",
-    "geom:latitude": 37.61277678323716,
-    "geom:longitude": -122.38487887460676,
+    "geom:latitude": 37.61277669327357,
+    "geom:longitude": -122.38487904670625,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -44,7 +44,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1613508485,
-    "wof:geomhash": "7ce54169186fd6c7e9f6a1b32822f529",
+    "wof:geomhash": "afff5d75d701bcccc3167888c12e44cb",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -73,7 +73,7 @@
     ],
     "wof:id": 1729837315,
     "wof:label": "B-12 Mid-Pier Gallery (2020-~05)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "1E Mid-Pier Gallery",
     "wof:parent_id": 1729792437,
     "wof:placetype": "enclosure",
@@ -89,10 +89,10 @@
     ]
   },
   "bbox": [
-    -122.38505058300001,
-    37.61263738100001,
-    -122.38471377299999,
-    37.61292060699998
+    -122.385051,
+    37.612637,
+    -122.384714,
+    37.612921
   ],
-  "geometry": {"coordinates":[[[-122.38505058300001,37.61269096400002],[-122.38485538600003,37.61263738100001],[-122.38471377299999,37.612863197000024],[-122.384889832,37.61292060699998],[-122.38505058300001,37.61269096400002]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.385051,37.612691],[-122.384855,37.612637],[-122.384714,37.612863],[-122.38489,37.612921],[-122.385051,37.612691]]]}
 }

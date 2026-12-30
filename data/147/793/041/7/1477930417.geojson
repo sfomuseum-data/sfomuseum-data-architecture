@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387194,37.620164,-122.387194,37.620164",
-    "geom:latitude": 37.62016391000003,
-    "geom:longitude": -122.38719426999995,
+    "geom:latitude": 37.620164,
+    "geom:longitude": -122.387194,
     "iso:country": "US",
     "lbl:latitude": 37.620164,
     "lbl:longitude": -122.387194,
@@ -51,7 +51,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881136,
-    "wof:geomhash": "af05e8b0bdd58309f5dd00414321481d",
+    "wof:geomhash": "c509d37a746bc127ba97157dd52648d1",
     "wof:hierarchy": [
       {
         "building_id": 1477855605,
@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930417,
     "wof:label": "F5 (2019-10)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F5",
     "wof:parent_id": 1477855703,
     "wof:placetype": "venue",
@@ -93,15 +93,18 @@
     ],
     "wof:supersedes": [
       1477921771,
-      1477930421
+      1477921773,
+      1477930421,
+      1729792491,
+      1745882239
     ],
     "wof:tags": []
   },
   "bbox": [
-    -122.38719426999995,
-    37.62016391000003,
-    -122.38719426999995,
-    37.62016391000003
+    -122.387194,
+    37.620164,
+    -122.387194,
+    37.620164
   ],
-  "geometry": {"coordinates":[-122.38719426999995,37.62016391000003],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387194,37.620164]}
 }

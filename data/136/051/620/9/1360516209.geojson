@@ -8,11 +8,11 @@
     "date:inception_upper": "2011-12-31",
     "edtf:cessation": "2014~",
     "edtf:inception": "2011~",
-    "geom:area": 5.735546703879926e-8,
+    "geom:area": 5.7258000003160196e-8,
     "geom:area_square_m": 561.784265,
     "geom:bbox": "-122.384291,37.615300,-122.383952,37.615616",
-    "geom:latitude": 37.6154571162206,
-    "geom:longitude": -122.38411942369108,
+    "geom:latitude": 37.61545722091819,
+    "geom:longitude": -122.38411954832512,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -47,12 +47,13 @@
       102087579,
       1159396333,
       1159396163,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "7fac406eb19484266c4ff9c8f70f6a10",
+    "wof:geomhash": "e693f9c2362bbca48a593dcfd07e6b26",
     "wof:hierarchy": [
       {
         "building_id": 1159396333,
@@ -63,13 +64,14 @@
         "enclosure_id": 1360516209,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396163
       }
     ],
     "wof:id": 1360516209,
     "wof:label": "C-04 Entrance Lobby C Meet and Greet (2011~ - 2014~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "C-04 Entrance Lobby C Meet and Greet",
     "wof:parent_id": 1159396163,
     "wof:placetype": "enclosure",
@@ -86,10 +88,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38429078898636,
-    37.61529954566394,
-    -122.38395197884988,
-    37.61561625948718
+    -122.384291,
+    37.6153,
+    -122.383952,
+    37.615616
   ],
-  "geometry": {"coordinates":[[[-122.38413979751249,37.61561625948718],[-122.38395197884988,37.61553523967193],[-122.38409192216712,37.61529954566394],[-122.38429078898636,37.61538056547919],[-122.38413979751249,37.61561625948718]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.38414,37.615616],[-122.383952,37.615535],[-122.384092,37.6153],[-122.384291,37.615381],[-122.38414,37.615616]]]}
 }

@@ -8,11 +8,11 @@
     "date:inception_upper": "2014-12-31",
     "edtf:cessation": "2017~",
     "edtf:inception": "2014~",
-    "geom:area": 9.846999942209095e-9,
+    "geom:area": 9.860000000063465e-9,
     "geom:area_square_m": 96.445046,
     "geom:bbox": "-122.384528,37.618602,-122.384383,37.618738",
-    "geom:latitude": 37.61866960803538,
-    "geom:longitude": -122.38445430994034,
+    "geom:latitude": 37.61866971264368,
+    "geom:longitude": -122.38445466666667,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -48,12 +48,13 @@
       102087579,
       1159396321,
       1159396157,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1672880995,
-    "wof:geomhash": "88e14de3ef92e0dfa167001d6478efb6",
+    "wof:geomhash": "eb5d0869af17e9ca404503d465bd07fb",
     "wof:hierarchy": [
       {
         "building_id": 1159396321,
@@ -65,13 +66,14 @@
         "enclosure_id": 1360516117,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396157
       }
     ],
     "wof:id": 1360516117,
     "wof:label": "E-06 Kid’s Spot Boarding Area E (2014~ - 2017~)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798585717,
     "wof:name": "E-06 Kid’s Spot Boarding Area E",
     "wof:parent_id": 1159157315,
     "wof:placetype": "enclosure",
@@ -86,10 +88,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.3845276236534,
-    37.61860175347619,
-    -122.38438278436661,
-    37.61873772487125
+    -122.384528,
+    37.618602,
+    -122.384383,
+    37.618738
   ],
-  "geometry": {"coordinates":[[[-122.38438278436661,37.61871010570178],[-122.38445252180101,37.61873772487125],[-122.3845276236534,37.61863149724012],[-122.38445252180101,37.61860175347619],[-122.38438278436661,37.61871010570178]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.384383,37.61871],[-122.384453,37.618738],[-122.384528,37.618631],[-122.384453,37.618602],[-122.384383,37.61871]]]}
 }

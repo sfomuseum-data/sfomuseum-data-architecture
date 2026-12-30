@@ -47,7 +47,8 @@
       102087579,
       1159554803,
       1159554821,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -66,13 +67,14 @@
         "enclosure_id": 1360516493,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554821
       }
     ],
     "wof:id": 1360516493,
     "wof:label": "F-06 Gate 72 (1988~ - 1990-08-06)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "F-06 Gate 72",
     "wof:parent_id": 1159554821,
     "wof:placetype": "enclosure",
@@ -92,5 +94,5 @@
     -122.386898,
     37.61903
   ],
-  "geometry": {"coordinates":[-122.386898,37.61903],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.386898,37.61903]}
 }

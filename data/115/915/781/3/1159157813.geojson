@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385047,37.613332,-122.385047,37.613332",
-    "geom:latitude": 37.61333194900004,
-    "geom:longitude": -122.38504725999996,
+    "geom:latitude": 37.613332,
+    "geom:longitude": -122.385047,
     "iso:country": "US",
     "lbl:latitude": 37.613332,
     "lbl:longitude": -122.385047,
@@ -41,7 +41,8 @@
       102087579,
       1159157271,
       1159157317,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -49,7 +50,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881147,
-    "wof:geomhash": "c9b74f6d1faca9908055bd3114ff943f",
+    "wof:geomhash": "4e265fc5b269a102ca98054e8319521a",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -60,13 +61,14 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1159157813,
         "wing_id": 1159157317
       }
     ],
     "wof:id": 1159157813,
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798585717,
     "wof:name": "B23",
     "wof:parent_id": 1159396217,
     "wof:placetype": "venue",
@@ -79,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38504725999996,
-    37.61333194900004,
-    -122.38504725999996,
-    37.61333194900004
+    -122.385047,
+    37.613332,
+    -122.385047,
+    37.613332
   ],
-  "geometry": {"coordinates":[-122.38504725999996,37.61333194900004],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385047,37.613332]}
 }

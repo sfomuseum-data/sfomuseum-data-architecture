@@ -44,7 +44,7 @@
     ],
     "wof:id": 1477921773,
     "wof:label": "Gate F76B (2019)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "F76B",
     "wof:parent_id": -1,
     "wof:placetype": "venue",
@@ -53,7 +53,8 @@
     ],
     "wof:repo": "sfomuseum-data-architecture",
     "wof:superseded_by": [
-      1477930417
+      1477930417,
+      1477930421
     ],
     "wof:supersedes": [],
     "wof:tags": []
@@ -64,5 +65,5 @@
     -122.38719426999995,
     37.62016391000003
   ],
-  "geometry": {"coordinates":[-122.38719426999995,37.62016391000003],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387194,37.620164]}
 }

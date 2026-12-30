@@ -43,7 +43,8 @@
       102087579,
       1159157271,
       1159157333,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -51,6 +52,7 @@
     "wof:geomhash": "d93b391b68ffe753c2c6c748078a297e",
     "wof:hierarchy": [
       {
+        "arcade_id": 1159157863,
         "building_id": 1159157271,
         "campus_id": 102527513,
         "concourse_id": 1159157335,
@@ -60,6 +62,7 @@
         "enclosure_id": 1360541677,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1159157863,
         "wing_id": 1159157333
@@ -67,7 +70,7 @@
     ],
     "wof:id": 1360541677,
     "wof:label": "AML Aviation Museum Gallery 06a-e (2017~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AML Aviation Museum Gallery 06a-e",
     "wof:parent_id": 1159157863,
     "wof:placetype": "enclosure",
@@ -89,5 +92,5 @@
     -122.387939,
     37.614512
   ],
-  "geometry": {"coordinates":[-122.387939,37.614512],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387939,37.614512]}
 }

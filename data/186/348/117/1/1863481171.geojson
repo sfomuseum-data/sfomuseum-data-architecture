@@ -1,5 +1,5 @@
 {
-  "id": 1477855951,
+  "id": 1863481171,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-11-09",
@@ -53,6 +53,7 @@
     "wof:geomhash": "d93b391b68ffe753c2c6c748078a297e",
     "wof:hierarchy": [
       {
+        "arcade_id": 1745885811,
         "building_id": 1745882083,
         "campus_id": 102527513,
         "concourse_id": 1745882437,
@@ -81,7 +82,7 @@
     ],
     "wof:id": 1863481171,
     "wof:label": "AML 03 AML North Interior (2021-05-25)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798566099,
     "wof:name": "AML 03 AML North Interior",
     "wof:parent_id": 1745885811,
     "wof:placetype": "enclosure",
@@ -103,5 +104,5 @@
     -122.387939,
     37.614512
   ],
-  "geometry": {"coordinates":[-122.387939,37.614512],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.387939,37.614512]}
 }

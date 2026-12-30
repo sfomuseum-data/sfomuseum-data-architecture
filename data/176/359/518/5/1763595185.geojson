@@ -1,5 +1,5 @@
 {
-  "id": 1729813685,
+  "id": 1763595185,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-11-09",
@@ -8,10 +8,10 @@
     "date:inception_upper": "2021-05-25",
     "edtf:cessation": "2021-11-09",
     "edtf:inception": "2021-05-25",
-    "geom:area": 1.5357189973283578e-9,
+    "geom:area": 1.5355000003182357e-9,
     "geom:bbox": "-122.387838,37.614338,-122.387755,37.614375",
-    "geom:latitude": 37.61435718833335,
-    "geom:longitude": -122.38779703838323,
+    "geom:latitude": 37.614357,
+    "geom:longitude": -122.3877971981982,
     "id": 1763595185,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
@@ -43,7 +43,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1613508484,
-    "wof:geomhash": "89fbe60fca50c2e8968eafd51a5d6152",
+    "wof:geomhash": "5ec792d41b69a96cae590f9d70c7cca9",
     "wof:hierarchy": [
       {
         "building_id": 1745882083,
@@ -69,7 +69,7 @@
       }
     ],
     "wof:id": 1763595185,
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585718,
     "wof:name": "AML Aviation Museum Gallery 04b Special Collections Room",
     "wof:parent_id": 1745882335,
     "wof:placetype": "enclosure",
@@ -85,10 +85,10 @@
     ]
   },
   "bbox": [
-    -122.387838284,
-    37.61433837200002,
-    -122.387755373,
-    37.61437541700002
+    -122.387838,
+    37.614338,
+    -122.387755,
+    37.614375
   ],
-  "geometry": {"coordinates":[[[-122.3878277,37.61433837200002],[-122.387755373,37.61435777600002],[-122.387764194,37.61437541700002],[-122.387838284,37.61435777600002],[-122.3878277,37.61433837200002]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387828,37.614338],[-122.387755,37.614358],[-122.387764,37.614375],[-122.387838,37.614358],[-122.387828,37.614338]]]}
 }

@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.389551,37.612089,-122.389551,37.612089",
-    "geom:latitude": 37.61208926389622,
-    "geom:longitude": -122.38955069433834,
+    "geom:latitude": 37.612089,
+    "geom:longitude": -122.389551,
     "iso:country": "US",
     "lbl:latitude": 37.612048,
     "lbl:longitude": -122.389573,
@@ -54,7 +54,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1612910012,
-    "wof:geomhash": "8487aff10732cbec6325bbe0bff51d61",
+    "wof:geomhash": "08a39c52e364950fbec7da8885cde29b",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -83,7 +83,7 @@
     ],
     "wof:id": 1729792623,
     "wof:label": "A8 (2020-~05)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A8",
     "wof:parent_id": 1729792581,
     "wof:placetype": "venue",
@@ -95,15 +95,16 @@
       1745882381
     ],
     "wof:supersedes": [
-      1477930299
+      1477930299,
+      1729792599
     ],
     "wof:tags": []
   },
   "bbox": [
-    -122.38955069433834,
-    37.61208926389622,
-    -122.38955069433834,
-    37.61208926389622
+    -122.389551,
+    37.612089,
+    -122.389551,
+    37.612089
   ],
-  "geometry": {"coordinates":[-122.38955069433834,37.61208926389622],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389551,37.612089]}
 }

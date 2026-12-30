@@ -11,8 +11,8 @@
     "flysfo:gate_code": "A4",
     "geom:area": 0,
     "geom:bbox": "-122.388887,37.613771,-122.388887,37.613771",
-    "geom:latitude": 37.61377095032846,
-    "geom:longitude": -122.38888665794431,
+    "geom:latitude": 37.613771,
+    "geom:longitude": -122.388887,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_approximate": 1,
@@ -44,7 +44,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1612910010,
-    "wof:geomhash": "ac2c7c434235cdd39c840c41825b3471",
+    "wof:geomhash": "b53d94b3418b6de4707c101d5c910d83",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -73,7 +73,7 @@
     ],
     "wof:id": 1729792617,
     "wof:label": "A4 (2020-~05)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A4",
     "wof:parent_id": 1729792581,
     "wof:placetype": "venue",
@@ -85,15 +85,16 @@
       1745882373
     ],
     "wof:supersedes": [
-      1477930289
+      1477930289,
+      1729792585
     ],
     "wof:tags": []
   },
   "bbox": [
-    -122.38888665794431,
-    37.61377095032846,
-    -122.38888665794431,
-    37.61377095032846
+    -122.388887,
+    37.613771,
+    -122.388887,
+    37.613771
   ],
-  "geometry": {"coordinates":[-122.38888665794431,37.61377095032846],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.388887,37.613771]}
 }

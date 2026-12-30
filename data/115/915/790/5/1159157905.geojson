@@ -47,7 +47,8 @@
       102087579,
       1159396319,
       1360521543,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -67,13 +68,14 @@
         "enclosure_id": 1159157905,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1360521543
       }
     ],
     "wof:id": 1159157905,
     "wof:label": "D-09 Central South (2001-12-10 - 2002-09-25)",
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798566099,
     "wof:name": "D-09 Central South",
     "wof:parent_id": 1360521543,
     "wof:placetype": "enclosure",
@@ -91,5 +93,5 @@
     -122.383596,
     37.617219
   ],
-  "geometry": {"coordinates":[-122.383596,37.617219],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.383596,37.617219]}
 }

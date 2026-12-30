@@ -8,11 +8,11 @@
     "date:inception_upper": "2017-12-31",
     "edtf:cessation": "2019-07-23",
     "edtf:inception": "2017~",
-    "geom:area": 1.1523960515878322e-7,
+    "geom:area": 1.1524100000131659e-7,
     "geom:area_square_m": 1128.729477,
     "geom:bbox": "-122.390084,37.616433,-122.389377,37.616759",
-    "geom:latitude": 37.61659358252093,
-    "geom:longitude": -122.38972520542025,
+    "geom:latitude": 37.61659366666667,
+    "geom:longitude": -122.3897249386503,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -48,7 +48,8 @@
       102087579,
       1159157271,
       1159157333,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -57,7 +58,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522859214,
-    "wof:geomhash": "da69d686407acbe846d0db0c09e2521a",
+    "wof:geomhash": "90588beb99c14ddfe6d5f8e69f231eae",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -69,13 +70,14 @@
         "enclosure_id": 1159157037,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157333
       }
     ],
     "wof:id": 1159157037,
     "wof:label": "G-02 International North Cases (2017~)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "G-02 International North Cases",
     "wof:parent_id": 1159157335,
     "wof:placetype": "enclosure",
@@ -92,10 +94,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39008352342279,
-    37.61643255118801,
-    -122.38937719568526,
-    37.6167588575159
+    -122.390084,
+    37.616433,
+    -122.389377,
+    37.616759
   ],
-  "geometry": {"coordinates":[[[-122.39008352342279,37.61658933885889],[-122.3894195753495,37.6167588575159],[-122.38937719568526,37.61658933885889],[-122.39003419876099,37.61643255118801],[-122.39008352342279,37.61658933885889]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.390084,37.616589],[-122.38942,37.616759],[-122.389377,37.616589],[-122.390034,37.616433],[-122.390084,37.616589]]]}
 }

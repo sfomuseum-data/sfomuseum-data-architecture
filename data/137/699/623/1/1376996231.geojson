@@ -10,8 +10,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.385689,37.612223,-122.385689,37.612223",
-    "geom:latitude": 37.61222281100004,
-    "geom:longitude": -122.385688717,
+    "geom:latitude": 37.612223,
+    "geom:longitude": -122.385689,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -31,12 +31,13 @@
       102087579,
       1159157271,
       1159157317,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1550597180,
-    "wof:geomhash": "6501a79f99130edf5c8789d896281cf9",
+    "wof:geomhash": "492a0a78cf3fbde60df3f34ab0cc1917",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -47,13 +48,14 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1376996231,
         "wing_id": 1159157317
       }
     ],
     "wof:id": 1376996231,
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "B28",
     "wof:parent_id": 1159396217,
     "wof:placetype": "venue",
@@ -66,10 +68,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.385688717,
-    37.61222281100004,
-    -122.385688717,
-    37.61222281100004
+    -122.385689,
+    37.612223,
+    -122.385689,
+    37.612223
   ],
-  "geometry": {"coordinates":[-122.385688717,37.61222281100004],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.385689,37.612223]}
 }

@@ -1,5 +1,5 @@
 {
-  "id": 1477855939,
+  "id": 1729813731,
   "type": "Feature",
   "properties": {
     "date:cessation_lower": "2021-11-09",
@@ -8,11 +8,11 @@
     "date:inception_upper": "2020-05-31",
     "edtf:cessation": "2021-11-09",
     "edtf:inception": "2020-~05",
-    "geom:area": 1.1280716488588273e-9,
+    "geom:area": 1.1500000001722752e-9,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387926,37.614317,-122.387847,37.614347",
-    "geom:latitude": 37.61433163483264,
-    "geom:longitude": -122.38788505833887,
+    "geom:latitude": 37.614331513043474,
+    "geom:longitude": -122.38788513623189,
     "iso:country": "US",
     "millsfield:wayfinding_detail": "",
     "millsfield:wayfinding_kind": "",
@@ -50,9 +50,10 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1612561837,
-    "wof:geomhash": "98e3976160084598b1cfbbb7cb8bc9c1",
+    "wof:geomhash": "a593f106782524e088f8b1e3eaedc53c",
     "wof:hierarchy": [
       {
+        "arcade_id": 1729813675,
         "building_id": 1729792387,
         "campus_id": 102527513,
         "concourse_id": 1729792679,
@@ -81,7 +82,7 @@
     ],
     "wof:id": 1729813731,
     "wof:label": "AML Aviation Museum Ceiling 07 (2020-~05)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "AML Aviation Museum Ceiling 07",
     "wof:parent_id": 1729813675,
     "wof:placetype": "enclosure",
@@ -98,10 +99,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38792648748326,
-    37.61431720276148,
-    -122.38784710460332,
-    37.61434719184945
+    -122.387926,
+    37.614317,
+    -122.387847,
+    37.614347
   ],
-  "geometry": {"coordinates":[[[-122.38785063273133,37.61434719184945],[-122.38792648748326,37.61432955120946],[-122.38792119529126,37.61431720276148],[-122.38784710460332,37.61433131527346],[-122.38785063273133,37.61434719184945]]],"type":"Polygon"}
+  "geometry": {"type":"Polygon","coordinates":[[[-122.387851,37.614347],[-122.387926,37.61433],[-122.387921,37.614317],[-122.387847,37.614331],[-122.387851,37.614347]]]}
 }

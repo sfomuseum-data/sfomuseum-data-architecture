@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.390313,37.620500,-122.390313,37.620500",
-    "geom:latitude": 37.62050005607242,
-    "geom:longitude": -122.39031259430392,
+    "geom:latitude": 37.6205,
+    "geom:longitude": -122.390313,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -36,7 +36,8 @@
       102087579,
       1159157271,
       1159157307,
-      85688637
+      85688637,
+      554784711
     ],
     "wof:breaches": [],
     "wof:controlled": [
@@ -44,7 +45,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881151,
-    "wof:geomhash": "adc69f91843e03e3f9f5739614ee486d",
+    "wof:geomhash": "a8d847312c896dc11d4920df7d297d2c",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -55,13 +56,14 @@
         "county_id": 102087579,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1159157849,
         "wing_id": 1159157307
       }
     ],
     "wof:id": 1159157849,
-    "wof:lastmodified": 1737577131,
+    "wof:lastmodified": 1798585717,
     "wof:name": "F87A",
     "wof:parent_id": 1159396301,
     "wof:placetype": "venue",
@@ -74,10 +76,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39031259430392,
-    37.62050005607242,
-    -122.39031259430392,
-    37.62050005607242
+    -122.390313,
+    37.6205,
+    -122.390313,
+    37.6205
   ],
-  "geometry": {"coordinates":[-122.39031259430392,37.62050005607242],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.390313,37.6205]}
 }

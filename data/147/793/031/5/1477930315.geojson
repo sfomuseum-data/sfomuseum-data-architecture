@@ -14,8 +14,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.390495,37.611664,-122.390495,37.611664",
-    "geom:latitude": 37.61166393100007,
-    "geom:longitude": -122.39049519999998,
+    "geom:latitude": 37.611664,
+    "geom:longitude": -122.390495,
     "iso:country": "US",
     "lbl:latitude": 37.611664,
     "lbl:longitude": -122.390495,
@@ -51,7 +51,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1522881122,
-    "wof:geomhash": "de48241f9afa09d248ad7000462d290f",
+    "wof:geomhash": "85d704631813b192c96777a3015f5244",
     "wof:hierarchy": [
       {
         "building_id": 1477855605,
@@ -80,7 +80,7 @@
     ],
     "wof:id": 1477930315,
     "wof:label": "A15 (2019-10)",
-    "wof:lastmodified": 1737577130,
+    "wof:lastmodified": 1798585717,
     "wof:name": "A15",
     "wof:parent_id": 1477855835,
     "wof:placetype": "venue",
@@ -92,15 +92,17 @@
       1729792641
     ],
     "wof:supersedes": [
-      1477855869
+      1477855869,
+      1729792601,
+      1745882357
     ],
     "wof:tags": []
   },
   "bbox": [
-    -122.39049519999998,
-    37.61166393100007,
-    -122.39049519999998,
-    37.61166393100007
+    -122.390495,
+    37.611664,
+    -122.390495,
+    37.611664
   ],
-  "geometry": {"coordinates":[-122.39049519999998,37.61166393100007],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.390495,37.611664]}
 }
